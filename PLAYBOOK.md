@@ -1,6 +1,6 @@
 # PLAYBOOK - Quick Skills Cheat Sheet
 
-A concise, scannable guide to all 28 global active skills and the on-demand library catalog.
+A concise, scannable guide to all 27 active skills and the 58-skill on-demand library catalog.
 
 ---
 
@@ -13,7 +13,7 @@ Follow this workflow for non-trivial features, refactors, and bug fixes:
 2. Design Seams     -->  skill: codebase-design
 3. Lock Spec        -->  skill: to-spec (/to-spec)
 4. Create Tickets   -->  skill: to-tickets (/to-tickets)
-5. Build Test-First -->  skill: implement & skill: tdd (/tdd)
+5. Build Test-First -->  skill: implement & skill: tdd (/tdd); coordinate parallel work with swarm
 6. Debug / Repro    -->  skill: diagnosing-bugs (/diagnosing-bugs)
 7. Code Review      -->  skill: code-review (/code-review)
 8. Verify           -->  skill: verify-<project> (via create-verification-skill)
@@ -36,52 +36,28 @@ Follow this workflow for non-trivial features, refactors, and bug fixes:
 
 ---
 
-## 2. Global Skills Catalog (28 Active Skills)
+## 2. Active Skills (27)
 
-### Core Flow & Architecture (15 Skills)
-* **`grill-with-docs`**: Socratic assumption-killing interview + glossary and ADR authoring.
-* **`domain-modeling`**: Builds domain terminology, entity boundaries, and ADR records.
-* **`codebase-design`**: Deep module design, interface boundaries, and "Design it twice".
-* **`to-spec`**: Converts conversation agreements into locked specification documents.
-* **`to-tickets`**: Breaks specs into vertical tracer-bullet tasks in `.scratch/<feature>/issues/*.md`.
-* **`implement`**: Builds a single ticket test-first with clean boundary adherence.
-* **`implement-spec`**: Coordinates parallel subagents across git worktrees to build multi-ticket specs.
-* **`tdd`**: Test-driven development loop: failure-mode enumeration, failing test first, minimal fix.
-* **`diagnosing-bugs`**: 4-step debugging loop: isolate, repro test, fix root cause, verify.
-* **`code-review`**: Dual-axis diff audit (standards and spec conformance).
-* **`create-verification-skill`**: Inspects project tech stack and generates `verify-<project>` runner.
-* **`maintain-verification-skill`**: Periodic audit pass to keep project feature maps honest.
-* **`pr`**: Production PR body template generator.
-* **`handoff`**: Saves conversation state to durable local `.scratch/HANDOFF.md`.
-* **`setup-matt-pocock-skills`**: Inits project issue tracker (local markdown) and domain docs.
+### Plan and build
+`grill-with-docs`, `codebase-design`, `to-spec`, `to-tickets`, `implement`, `implement-spec`, `swarm`, `using-git-worktrees`
 
-### Frontend Excellence (3 Skills)
-* **`taste-skill`**: Anti-slop frontend art direction, curated palettes, and visual review loops.
-* **`shadcn`**: Component management, styling patterns, and CLI recipes for shadcn/ui.
-* **`emil-design-eng`**: Emil Kowalski's motion design, spring curves, micro-interactions, and polish.
+### Debug, test, review, and verify
+`diagnosing-bugs`, `tdd`, `e2e`, `code-review`, `create-verification-skill`, `maintain-verification-skill`
 
-### Full-Stack & Database (4 Skills)
-* **`postgres-best-practices`**: Supabase guide for schema design, migrations, indexing, and RLS.
-* **`supabase`**: Supabase client setup, SSR cookies, Auth JWT, Edge Functions, and Storage.
-* **`react-best-practices`**: Vercel's 40+ rules for Next.js App Router, RSC, and performance.
-* **`e2e-testing`**: Playwright browser automation and agentic user-journey testing.
+### Product quality and maintenance
+`design-taste-frontend`, `accessibility-engineering`, `vercel-react-best-practices`, `security-audit`, `performance-optimization`, `untangle-codebase`, `dont-repeat-yourself`, `prune-tests`, `supabase-postgres-best-practices`
 
-### Code Quality, Refactoring & Growth (6 Skills)
-* **`ponytail`**: Lazy senior dev mode: smallest working diff, native platform APIs, zero bloat.
-* **`untangle-codebase`**: Deep refactor engine to decouple circular dependencies and bloated files.
-* **`prune-tests`**: Scans for dead tests, redundant assertions, and tautological mocks.
-* **`unslop`**: Cuts AI buzzwords, robotic transitions, and filler from writing.
-* **`find-skills`**: Discovers, evaluates, and audits community skills safely before installing.
-* **`build-in-public`**: Converts `JOURNAL.md` work cards into proof-first X and LinkedIn posts.
+### Support
+`domain-modeling`, `find-skills`, `handoff`, `pr`
 
 ---
 
-## 3. On-Demand Library Catalog (`C:\Users\kwakh\.agents\library\`)
+## 3. On-Demand Library Catalog (`D:\workflow\library\`)
 
-Specialized reference guides and tools loaded as needed:
+Specialized reference guides and tools loaded as needed. See the [complete domain-sorted skill catalog](docs/SKILL-CATALOG.md) for descriptions of all active and library skills.
 * **`ai-infra/`**: `mcp-builder` (MCP server development), `writing-for-agents` (prompt mechanics).
 * **`scraping/`**: `scrapling-official` (stealth web scraping with Python Scrapling).
-* **`security/`**: `security-audit` (Cloudflare defensive security guidance, vulnerability review, attack classes, and report validation).
-* **`seo-and-marketing/`**: Comprehensive 30+ skill suite for programmatic SEO, technical audits, title tags, schema, and competitor research.
-* **`tools/`**: `blast-radius`, `using-git-worktrees`, `improve-codebase-architecture`, `prototype`, `wizard`.
-* **`ui-styles/`**: `animate`, `animate-expo`, `break-ui`, `mobile-native`, `review-animations`.
+* **`seo-and-marketing/`**: Illyism's 32 SEO skills plus adjacent marketing, copywriting, and SEO-specialist skills.
+* **`tools/`**: `blast-radius`, `improve-codebase-architecture`, `prototype`, `wizard`, decision helpers, and small utilities.
+* **`ui-styles/`**: UI craft, mobile interaction, and animation specialists such as `animate`, `break-ui`, and `review-animations`.
+* **`stack-specific/`**: Service-specific skills such as Supabase.
