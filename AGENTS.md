@@ -1,4 +1,5 @@
 # AGENTS.md - How to work
+Global master rules: read C:/Users/kwakh/.agents/AGENTS.md first. This file adds repository-specific rules.
 
 ## Voice
 - Use simple everyday English. Answer first and keep it brief.

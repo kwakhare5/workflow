@@ -1,5 +1,10 @@
 # Development Journal
 
+## 2026-12-05 — Synchronized the Live Skill Master
+- **Problem:** IDEs loaded a C: skill tree that differed from the updated D: backup, and the global rules lacked a catalog pointer.
+- **Change:** Mirrored active/library skills and docs to C:, preserved IDE-managed `.system` skills, kept global and project AGENTS files in their proper roles, and repaired path/tool assumptions found in the audit.
+- **Proof:** C: and D: match for all 1,825 skill files, 166 library files, 2 docs, and 7 templates; rule hardlinks and IDE junctions still resolve to the C: master.
+
 ## 2026-12-05 — Refreshed Skill Packages and Aligned Names
 - **Problem:** Local skill packages had stale instructions and mismatched names compared with their upstream source folders.
 - **Change:** Replaced 84 complete skill folders from current upstream checkouts, removed `ketchup` and `setup-matt-pocock-skills`, aligned four folder names, and regenerated the domain catalog. Kept the user-owned `build-in-public` skill for later refinement.

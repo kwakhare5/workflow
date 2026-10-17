@@ -3,7 +3,7 @@
 Karan Wakhare's coding-agent workflow: global rules + 27 active skills + 58 on-demand library skills.
 
 ## System Master Architecture
-The live master is `C:/Users/kwakh/.agents`. `D:/workflow` is its version-controlled backup for GitHub. Keep the master authoritative and sync regular files from this repository to it; do not put machine-specific junctions in Git.
+The live master is `C:/Users/kwakh/.agents`. `D:/workflow` is its version-controlled backup for GitHub. Keep the master authoritative and sync regular files from this repository to it; do not put machine-specific junctions in Git. The repository-root AGENTS.md is a project-specific overlay; the C: AGENTS.md remains the global master.
 - **Skills (`27 active`):** Claude `~/.claude/skills`, Antigravity `~/.gemini/config/skills`, and Qoder `~/.qoder/skills` are junctions to `C:/Users/kwakh/.agents/skills`. Codex reads `~/.agents/skills` directly from that master.
 - **Rules (`AGENTS.md`):** `~/.gemini/config/AGENTS.md`, `~/.codex/AGENTS.md`, `~/.claude/CLAUDE.md`, `~/.qoder/AGENTS.md` are NTFS hardlinks of `C:\Users\kwakh\.agents\AGENTS.md`. Editing the master updates all tools simultaneously.
 - **Templates (`7 templates`):** `~/.gemini/config/templates`, `~/.codex/templates`, `~/.claude/templates`, `~/.qoder/templates` are NTFS junctions pointing to `C:\Users\kwakh\.agents\templates`.
