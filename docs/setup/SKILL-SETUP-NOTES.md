@@ -38,6 +38,7 @@ Source repository revisions used:
 | [Taste skill](https://github.com/Leonxlnx/taste-skill) | `952435f63acece7d2fcb4b4d3c1786c1c43603e0` |
 | [Cloudflare security audit](https://github.com/cloudflare/security-audit-skill) | `c1c8a8c1471069fb0e188eeaff69b8e8db6564a8` |
 | [Ponytail](https://github.com/DietrichGebert/ponytail) | `ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10` |
+| [Profound marketing skills](https://github.com/retieedra-profound/skills-marketing-library) | `80293f156c27d3f90aedebfb3c27309769b2eec6` |
 | [Obra Superpowers](https://github.com/obra/superpowers) | `22f0b463e7a5e579904dd6211a520321035526f7` |
 | [shadcn/ui](https://github.com/shadcn-ui/ui) | `f171c8ffcd10316e1133fc176d5c67cbe862c03c` |
 
