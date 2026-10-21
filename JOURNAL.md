@@ -1,5 +1,10 @@
 # Development Journal
 
+## 2026-12-05 — Sorted Skills, Refreshed Latest Upstream, and Synced Master
+- **Problem:** Active folder carried occasional, stack-specific, Cursor-coupled, and paid-API/duplicate skills, while `grill-with-docs` lacked `grilling` and `handoff` conflicted with `.scratch/HANDOFF.md`.
+- **Change:** Pruned `29` low-value/redundant/vendor-locked skills, moved `12` specialist skills into `library/`, fetched fresh copies from all `18` upstream GitHub repos, added `grilling`, `frontend-ui-engineering`, and a standalone `no-comments`, fixed `grill-with-docs`/`handoff`/dead links, updated docs, and synced to `C:\Users\kwakh\.agents`.
+- **Proof:** `13` active + `46` library (`59` total) verified in parity between `d:\workflow` and `C:\Users\kwakh\.agents`, NTFS junctions/hardlinks preserved, `.system` skills untouched.
+
 ## 2026-12-05 — Synchronized the Live Skill Master
 - **Problem:** IDEs loaded a C: skill tree that differed from the updated D: backup, and the global rules lacked a catalog pointer.
 - **Change:** Mirrored active/library skills and docs to C:, preserved IDE-managed `.system` skills, kept global and project AGENTS files in their proper roles, and repaired path/tool assumptions found in the audit.
