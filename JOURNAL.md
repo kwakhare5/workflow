@@ -1,5 +1,10 @@
 # Development Journal
 
+## 2026-12-05 — Redesigned Templates, Flattened Library, and Cleaned Workspace
+- **Problem:** `docs/setup` was stale, `library/seo-and-marketing/seo-skills/` held unused plugin wrappers, `templates/` had hardcoded SaaS/dark-theme assumptions and stale skill refs, and `.scratch/` held `267 MB` of old backups.
+- **Change:** Removed `docs/setup` and `seo-skills` wrapper metadata, flattened all `16` SEO/marketing skills under `library/seo-and-marketing/`, updated `library/README.md` and `docs/SKILL-CATALOG.md`, redesigned `6` starter templates, synced `C:\Users\kwakh\.agents` (including `templates/`), and cleared `.scratch/`.
+- **Proof:** `D:` and `C:` match (`13` active, `46` library, `7` templates, `1` catalog doc, `6` `.system` preserved, `5` hardlinks intact); clean local commit on `main`.
+
 ## 2026-12-05 — Sorted Skills, Refreshed Latest Upstream, and Synced Master
 - **Problem:** Active folder carried occasional, stack-specific, Cursor-coupled, and paid-API/duplicate skills, while `grill-with-docs` lacked `grilling` and `handoff` conflicted with `.scratch/HANDOFF.md`.
 - **Change:** Pruned `29` low-value/redundant/vendor-locked skills, moved `12` specialist skills into `library/`, fetched fresh copies from all `18` upstream GitHub repos, added `grilling`, `frontend-ui-engineering`, and a standalone `no-comments`, fixed `grill-with-docs`/`handoff`/dead links, updated docs, and synced to `C:\Users\kwakh\.agents`.

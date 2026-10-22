@@ -1,49 +1,40 @@
 # AGENTS.md - <Project name>
 
-Global rules: read C:\Users\kwakh\.agents\AGENTS.md first. This file adds project facts. It can make global rules stricter, never looser. Do not repeat global rules here.
+Global rules: follow `C:\Users\kwakh\.agents\AGENTS.md` first. This file adds project facts and stricter constraints only; do not repeat global rules here.
 
 ## What this is
 - One line: what it does and who uses it.
-- Out of scope: ...
+- Out of scope: `<non-goals for v1>`
 
 ## Stack and commands
-- Stack: language, framework, database, hosting (one line each).
+- Stack: `<language, framework, database, hosting>`
 - Install: `<cmd>`
 - Dev server: `<cmd>` (port `<port>`)
 - Test: `<cmd>`
-- Build: `<cmd>`
 - Lint / typecheck: `<cmd>`
+- Build: `<cmd>`
 - Database / seed: `<cmd>` (if applicable)
-- Environment variable names only. No secrets or values here.
+- Env vars needed (names only, no secrets): `<VAR_ONE, VAR_TWO>`
 
 ## Specialist skills
-- UI direction: `<one skill name>`. Load it for any UI work in this project.
-- Language / service skills: `<names>`.
-- Missing capability: check C:\Users\kwakh\.agents\skills\ then C:\Users\kwakh\.agents\library\. If not found, research via /find-skills, verify license/dependencies, and propose before npx skills add.
+- Load from `C:\Users\kwakh\.agents\docs\SKILL-CATALOG.md` -> `C:\Users\kwakh\.agents\library\` when working in this repo:
+  - UI / styling: `<e.g. shadcn, frontend-ui-engineering, design-taste-frontend, accessibility-engineering>`
+  - Stack / domain: `<e.g. vercel-react-best-practices, supabase, supabase-postgres-best-practices>`
+- Missing capability: check `skills/`, then `docs/SKILL-CATALOG.md` (`library/`). Only search external skills (`find-skills`) and ask before installing anything.
 
-## Project rules & guardrails
-- Data contract: invariants and gotchas that prevent past breakages.
-- Strict types: no `any` or loose casts.
-- Database: never modify or delete migrations that have already run.
-- Required env vars and behavior when one is missing.
+## Project rules and invariants
+- Data / domain contracts: `<invariants and gotchas that prevent breakages>`
+- Compatibility / migrations: `<e.g. never edit applied migrations>`
+- Error / missing-env behavior: `<fail loud on missing config, etc.>`
 
 ## Verification
-- Verification skill: `.agents/skills/verify-<project>/`. If missing, generate with create-verification-skill; audit with maintain-verification-skill.
-- Feature map: `.agents/skills/verify-<project>/features/`
-- Drive only the changed feature and callers. Go broader only for shared code or wide impact.
-- Done check: verification proof pasted, or tests plus build pass with output shown.
+- Automated checks: `<exact test, typecheck, lint, and build commands>`
+- Project verification skill (optional): `.agents/skills/verify-<project>/` (or `.claude/skills/verify-<project>/`), generated via `library/engineering/create-verification-skill` and maintained via `maintain-verification-skill`.
+- Exercise changed behavior directly and report exact commands and output.
 
 ## Project stops
-- Stops this project adds on top of global approval limits (e.g., never touch table X, never call live payment API).
+- Extra stops on top of global approval limits (e.g., `<never touch prod DB / payment API>`).
 
-## Folder map
-- `<path>/`: what lives here.
-
-## Do not touch
-- Locked files, generated or vendored code, applied migrations.
-
-## Open decisions
-- Unresolved choices, one line each.
-
-## Doc map
-- List only documents that actually exist, with their paths.
+## Folder map and doc map
+- `<path>/`: `<what lives here>`
+- Docs present: `<list only files that exist, e.g. ARCHITECTURE.md, GLOSSARY.md, docs/adr/>`
