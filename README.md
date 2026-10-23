@@ -1,27 +1,75 @@
 # workflow
 
-Karan Wakhare's coding-agent workflow: global rules + 13 active skills + 46 on-demand library skills.
+A context-lean coding-agent workflow: shared global rules, **13 always-on core skills**, **46 on-demand specialist library skills**, and **7 project starter templates** kept in sync across **Codex**, **Antigravity**, **Qoder**, and **Claude Code**.
 
-## System Master Architecture
-The live master is `C:/Users/kwakh/.agents`. `D:/workflow` is its version-controlled backup for GitHub. Keep the master authoritative and sync regular files from this repository to it; do not put machine-specific junctions in Git. The repository-root AGENTS.md is a project-specific overlay; the C: AGENTS.md remains the global master.
-- **Skills (`13 active`):** Claude `~/.claude/skills`, Antigravity `~/.gemini/config/skills`, and Qoder `~/.qoder/skills` are junctions to `C:/Users/kwakh/.agents/skills`. Codex reads `~/.agents/skills` directly from that master.
-- **Rules (`AGENTS.md`):** `~/.gemini/config/AGENTS.md`, `~/.codex/AGENTS.md`, `~/.claude/CLAUDE.md`, `~/.qoder/AGENTS.md` are NTFS hardlinks of `C:\Users\kwakh\.agents\AGENTS.md`. Editing the master updates all tools simultaneously.
-- **Templates (`7 templates`):** `~/.gemini/config/templates`, `~/.codex/templates`, `~/.claude/templates`, `~/.qoder/templates` are NTFS junctions pointing to `C:\Users\kwakh\.agents\templates`.
-- **Library:** On-demand skills are already stored in `C:/Users/kwakh/.agents/library`. Find one in the catalog, then read its `SKILL.md` and linked resources; no download is needed.
-- **Repository:** `D:/workflow` is the regular-file backup for GitHub; local junctions stay outside the repository.
+---
 
-## What is in here
-- `AGENTS.md` - Global working rules (flow + strict safety guardrails)
-- `PLAYBOOK.md` - Quick skills cheat sheet & reference guide
-- `templates/` - 7 project starter templates (`AGENTS.template.md`, `TASKS.md`, `ARCHITECTURE.md`, `DESIGN.md`, `GLOSSARY.md`, `JOURNAL.md`, `PRD.md`)
-- `skills/` - 13 active core engineering-loop skills, always available
-- `library/` - 46 on-demand specialist, engineering, stack, UI, and SEO/marketing skills
-- `docs/SKILL-CATALOG.md` - complete domain-sorted list of active and library skills
+## Why a Two-Tier Skill System?
+
+Loading 50+ skills into every session wastes context tokens and makes agents confuse unrelated stacks (for example, triggering React or SEO rules inside a Python CLI repo).
+
+1. **Active (`skills/` — 13 skills):** Always auto-discovered by your IDEs. Covers only the universal engineering loop that applies to any codebase.
+2. **Library (`library/` — 46 skills):** Stored locally on disk across 7 specialist domains (`ai-infra`, `engineering`, `scraping`, `seo-and-marketing`, `stack-specific`, `tools`, `ui-styles`). `AGENTS.md` directs agents to check [docs/SKILL-CATALOG.md](docs/SKILL-CATALOG.md) and read only the matching `SKILL.md` when a task needs it.
+
+---
 
 ## The Engineering Loop
-`grill-with-docs` (`grilling` + `domain-modeling`) -> `codebase-design` -> `to-spec` -> `to-tickets` -> `using-git-worktrees` -> `tdd` / `implement-spec` -> `diagnosing-bugs` -> `code-review` -> `pr` -> `handoff`
+
+Non-trivial features and fixes follow a predictable loop (see [PLAYBOOK.md](PLAYBOOK.md) for prompts and details):
+
+```
+grill-with-docs (grilling + domain-modeling)
+  -> codebase-design
+  -> to-spec
+  -> to-tickets
+  -> using-git-worktrees
+  -> tdd / implement-spec
+  -> diagnosing-bugs
+  -> code-review
+  -> pr
+  -> handoff
+```
+
+---
+
+## Repository Structure
+
+| Path | What lives here |
+|---|---|
+| [AGENTS.md](AGENTS.md) | Global rules: response voice, workflow steps, scope/approval gates, subagent roles, testing, security, and doc rules |
+| [PLAYBOOK.md](PLAYBOOK.md) | Quick cheat sheet for the engineering loop, active skills, and library domains |
+| [docs/SKILL-CATALOG.md](docs/SKILL-CATALOG.md) | Domain-sorted index of all 13 active and 46 library skills |
+| `skills/` | 13 core engineering-loop skills (auto-loaded) |
+| `library/` | 46 on-demand specialist skills (`ai-infra`, `engineering`, `scraping`, `seo-and-marketing`, `stack-specific`, `tools`, `ui-styles`) |
+| `templates/` | 7 starter files for new repos: `AGENTS.md`, `ARCHITECTURE.md`, `DESIGN.md`, `GLOSSARY.md`, `JOURNAL.md`, `PRD.md`, `TASKS.md` |
+| `scripts/` | PowerShell helpers: `sync-master.ps1`, `setup-links.ps1`, and `init-project.ps1` |
+
+---
+
+## Multi-Tool Master Sync (Windows)
+
+`C:\Users\kwakh\.agents` is the live master read by local tools; `D:\workflow` is the version-controlled GitHub repository (regular files only — no NTFS junctions/hardlinks committed to Git).
+
+- **Active skills (`13`):** `~/.claude/skills`, `~/.gemini/config/skills`, and `~/.qoder/skills` are NTFS junctions to `C:\Users\kwakh\.agents\skills` (Codex reads `~/.agents/skills` directly). IDE-managed `.system/` skills on `C:` stay outside this repo.
+- **Rules (`AGENTS.md`):** `~/.gemini/config/AGENTS.md`, `~/.codex/AGENTS.md`, `~/.claude/CLAUDE.md`, and `~/.qoder/AGENTS.md` are NTFS hardlinks to `C:\Users\kwakh\.agents\AGENTS.md` — updating `AGENTS.md` in-place updates every tool at once.
+- **Templates (`7`):** `~/.gemini/config/templates`, `~/.codex/templates`, `~/.claude/templates`, and `~/.qoder/templates` are NTFS junctions to `C:\Users\kwakh\.agents\templates`.
+- **Library (`46`):** Stored locally at `C:\Users\kwakh\.agents\library\` and indexed via `C:\Users\kwakh\.agents\docs\SKILL-CATALOG.md`.
+
+---
+
+## Starting a New Project
+
+Run `.\scripts\init-project.ps1 -ProjectPath D:\my-project` (or pass `-All` for all 7 files), or copy the starter files you need from `templates/`:
+
+- `templates/AGENTS.md` — thin project overlay (stack, exact test/lint/build commands, project invariants, and which `library/` skills apply)
+- `templates/PRD.md`, `templates/ARCHITECTURE.md`, `templates/DESIGN.md`, `templates/GLOSSARY.md`, `templates/TASKS.md`, `templates/JOURNAL.md` — fill lazily as needed
+
+Sync edits from this repo back to `C:\Users\kwakh\.agents` anytime with `.\scripts\sync-master.ps1`, and verify or recreate tool links with `.\scripts\setup-links.ps1`.
+
+---
 
 ## Sources and Credits
+
 | What | Source repo | Commit / Date | License |
 |---|---|---|---|
 | Engineering loop & productivity | https://github.com/mattpocock/skills | 4536c43 (checked 2026-12-05) | MIT |
