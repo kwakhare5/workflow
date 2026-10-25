@@ -1,6 +1,6 @@
 # Skills catalog
 
-There are **13 active skills** and **46 library skills** (59 unique names). Active skills are available when relevant; library skills are loaded on demand for specialist tasks.
+There are **13 active skills** and **46 library skills** (59 unique names). Active skills are available when relevant; library skills are grouped by task so you can load one skill or an entire task folder on demand.
 
 Descriptions come from each skill's current entry file. Read the linked folder for the complete skill and its supporting files.
 
@@ -22,32 +22,46 @@ Descriptions come from each skill's current entry file. Read the linked folder f
 | [to-tickets](../skills/to-tickets/SKILL.md) | Active | Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocki… |
 | [using-git-worktrees](../skills/using-git-worktrees/SKILL.md) | Active | Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback |
 
-## Library: ai-infra
+## Library: deep-clean
 
 | Skill | Location | What it does |
 |---|---|---|
-| [find-skills](../library/ai-infra/find-skills/SKILL.md) | Library | Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can...", or express interest in extending capabilities. This skill should be used … |
-| [mcp-builder](../library/ai-infra/mcp-builder/SKILL.md) | Library | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services,… |
-| [writing-for-agents](../library/ai-infra/writing-for-agents/SKILL.md) | Library | Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md. |
+| [dont-repeat-yourself](../library/deep-clean/dont-repeat-yourself/SKILL.md) | Library | Find every concept implemented more than once in a scope (a repository, a PR, a directory, a concept) and give it one well-tested implementation. Identical copies are extracted automatically; behaviour differences and h… |
+| [improve-codebase-architecture](../library/deep-clean/improve-codebase-architecture/SKILL.md) | Library | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. |
+| [no-comments](../library/deep-clean/no-comments/SKILL.md) | Library | Audit a diff or files for redundant comments, bad lint/type suppressions, and workaround code; fix accepted findings and offer type/test/lint encodings for real constraints. |
+| [prune-tests](../library/deep-clean/prune-tests/SKILL.md) | Library | Prune tests that guard no behavior. |
+| [untangle-codebase](../library/deep-clean/untangle-codebase/SKILL.md) | Library | Untangle a whole codebase in one pass, so agents working in it read less per change, break less without noticing, and debug faster. |
 
-## Library: engineering
-
-| Skill | Location | What it does |
-|---|---|---|
-| [create-verification-skill](../library/engineering/create-verification-skill/SKILL.md) | Library | Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, \"make a control skill for this repo\", or when a project … |
-| [dont-repeat-yourself](../library/engineering/dont-repeat-yourself/SKILL.md) | Library | Find every concept implemented more than once in a scope (a repository, a PR, a directory, a concept) and give it one well-tested implementation. Identical copies are extracted automatically; behaviour differences and h… |
-| [maintain-verification-skill](../library/engineering/maintain-verification-skill/SKILL.md) | Library | Periodic pass that keeps a project's verification skill and feature map honest: parallel source readers per feature, one live session driving every feature, at most one PR of proven corrections. Use for /maintain-verifi… |
-| [no-comments](../library/engineering/no-comments/SKILL.md) | Library | Audit a diff or files for redundant comments, bad lint/type suppressions, and workaround code; fix accepted findings and offer type/test/lint encodings for real constraints. |
-| [performance-optimization](../library/engineering/performance-optimization/SKILL.md) | Library | Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals or load times need improvement,… |
-| [prune-tests](../library/engineering/prune-tests/SKILL.md) | Library | Prune tests that guard no behavior. |
-| [security-audit](../library/engineering/security-audit/SKILL.md) | Library | Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, or pen tests. Run the co… |
-| [untangle-codebase](../library/engineering/untangle-codebase/SKILL.md) | Library | Untangle a whole codebase in one pass, so agents working in it read less per change, break less without noticing, and debug faster. |
-
-## Library: scraping
+## Library: verify-and-audit
 
 | Skill | Location | What it does |
 |---|---|---|
-| [scrapling-official](../library/scraping/scrapling-official/SKILL.md) | Library | Scrape web pages using Scrapling with HTTP requests, stealth browsers, JavaScript rendering, browser actions, API response capture, concurrent spiders, and adaptive parsing. Use when asked to scrape, crawl, or extract d… |
+| [blast-radius](../library/verify-and-audit/blast-radius/SKILL.md) | Library | Find what a change could break somewhere else before it ships, beyond the diff, and prove the one fact it's safe because of by running real code instead of writing it up. Use for 'blast radius of X', 'what could this br… |
+| [create-verification-skill](../library/verify-and-audit/create-verification-skill/SKILL.md) | Library | Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, \"make a control skill for this repo\", or when a project … |
+| [maintain-verification-skill](../library/verify-and-audit/maintain-verification-skill/SKILL.md) | Library | Periodic pass that keeps a project's verification skill and feature map honest: parallel source readers per feature, one live session driving every feature, at most one PR of proven corrections. Use for /maintain-verifi… |
+| [performance-optimization](../library/verify-and-audit/performance-optimization/SKILL.md) | Library | Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals or load times need improvement,… |
+| [security-audit](../library/verify-and-audit/security-audit/SKILL.md) | Library | Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, or pen tests. Run the co… |
+
+## Library: ui-and-polish
+
+| Skill | Location | What it does |
+|---|---|---|
+| [accessibility-engineering](../library/ui-and-polish/accessibility-engineering/SKILL.md) | Library | Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running axe-core or pa11y, triaging a11y violations, or checking scree… |
+| [animate](../library/ui-and-polish/animate/SKILL.md) | Library | Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrup… |
+| [break-ui](../library/ui-and-polish/break-ui/SKILL.md) | Library | Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers — then render it … |
+| [design-taste-frontend](../library/ui-and-polish/design-taste-frontend/SKILL.md) | Library | tasteskill 2.5.1, the anti-slop frontend skill. Builds professional company websites at the level of figma.com and x.ai: plain copy in a voice of its own, one system, one section per screen, equal edges, real photograph… |
+| [frontend-ui-engineering](../library/ui-and-polish/frontend-ui-engineering/SKILL.md) | Library | Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, creating components, implementing layouts, meeting WCAG accessibility requirements, managing state,… |
+| [mobile-native](../library/ui-and-polish/mobile-native/SKILL.md) | Library | Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate "a website in a browser" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inpu… |
+| [review-animations](../library/ui-and-polish/review-animations/SKILL.md) | Library | Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned. |
+| [shadcn](../library/ui-and-polish/shadcn/SKILL.md) | Library | Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI, including chat interfaces. Provides project context, component docs, and usage examples. Applies when working wit… |
+
+## Library: stack
+
+| Skill | Location | What it does |
+|---|---|---|
+| [supabase](../library/stack/supabase/SKILL.md) | Library | Use when doing ANY task involving Supabase. Triggers: Supabase products (Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron, Queues); client libraries and SSR integrations (supabase-js, @supabase/ssr) in N… |
+| [supabase-postgres-best-practices](../library/stack/supabase-postgres-best-practices/SKILL.md) | Library | Postgres best practices maintained by Supabase, for Postgres running anywhere. Load this skill BEFORE writing or changing anything that lives in a Postgres database: creating or altering tables and columns (including ch… |
+| [vercel-react-best-practices](../library/stack/vercel-react-best-practices/SKILL.md) | Library | React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tas… |
 
 ## Library: seo-and-marketing
 
@@ -70,35 +84,26 @@ Descriptions come from each skill's current entry file. Read the linked folder f
 | [seo-blog-images](../library/seo-and-marketing/seo-blog-images/SKILL.md) | Library | Plan, generate, compress, verify, and wire high-CTR cover images and inline proof visuals into blog posts (MDX, Astro, Next.js, Hugo, HTML) with strict image SEO checks. Use when adding a blog cover or OG image, generat… |
 | [unslop-seo](../library/seo-and-marketing/unslop-seo/SKILL.md) | Library | Run an in-place editorial de-slopping and structural Answer-Engine (GEO / LLM citation) HTML pass across MDX blog posts, landing pages, and documentation. Use when cleaning up AI-generated drafts, grounding vague market… |
 
-## Library: stack-specific
+## Library: scraping
 
 | Skill | Location | What it does |
 |---|---|---|
-| [supabase](../library/stack-specific/supabase/SKILL.md) | Library | Use when doing ANY task involving Supabase. Triggers: Supabase products (Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron, Queues); client libraries and SSR integrations (supabase-js, @supabase/ssr) in N… |
-| [supabase-postgres-best-practices](../library/stack-specific/supabase-postgres-best-practices/SKILL.md) | Library | Postgres best practices maintained by Supabase, for Postgres running anywhere. Load this skill BEFORE writing or changing anything that lives in a Postgres database: creating or altering tables and columns (including ch… |
-| [vercel-react-best-practices](../library/stack-specific/vercel-react-best-practices/SKILL.md) | Library | React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tas… |
+| [scrapling-official](../library/scraping/scrapling-official/SKILL.md) | Library | Scrape web pages using Scrapling with HTTP requests, stealth browsers, JavaScript rendering, browser actions, API response capture, concurrent spiders, and adaptive parsing. Use when asked to scrape, crawl, or extract d… |
 
-## Library: tools
+## Library: thinking-and-writing
 
 | Skill | Location | What it does |
 |---|---|---|
-| [blast-radius](../library/tools/blast-radius/SKILL.md) | Library | Find what a change could break somewhere else before it ships, beyond the diff, and prove the one fact it's safe because of by running real code instead of writing it up. Use for 'blast radius of X', 'what could this br… |
-| [improve-codebase-architecture](../library/tools/improve-codebase-architecture/SKILL.md) | Library | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. |
-| [prototype](../library/tools/prototype/SKILL.md) | Library | Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like. |
-| [show-me](../library/tools/show-me/SKILL.md) | Library | Help the user understand the current topic visually with concise diagrams, code-shape sketches, and focused HTML artifacts. |
-| [to-questionnaire](../library/tools/to-questionnaire/SKILL.md) | Library | Turn a decision you can't fully answer into a questionnaire for someone else to fill in. |
-| [unslop](../library/tools/unslop/SKILL.md) | Library | Cut AI tells from any writing. |
-| [wizard](../library/tools/wizard/SKILL.md) | Library | Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or run… |
+| [prototype](../library/thinking-and-writing/prototype/SKILL.md) | Library | Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like. |
+| [show-me](../library/thinking-and-writing/show-me/SKILL.md) | Library | Help the user understand the current topic visually with concise diagrams, code-shape sketches, and focused HTML artifacts. |
+| [to-questionnaire](../library/thinking-and-writing/to-questionnaire/SKILL.md) | Library | Turn a decision you can't fully answer into a questionnaire for someone else to fill in. |
+| [unslop](../library/thinking-and-writing/unslop/SKILL.md) | Library | Cut AI tells from any writing. |
+| [wizard](../library/thinking-and-writing/wizard/SKILL.md) | Library | Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or run… |
 
-## Library: ui-styles
+## Library: agent-and-mcp
 
 | Skill | Location | What it does |
 |---|---|---|
-| [accessibility-engineering](../library/ui-styles/accessibility-engineering/SKILL.md) | Library | Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running axe-core or pa11y, triaging a11y violations, or checking scree… |
-| [animate](../library/ui-styles/animate/SKILL.md) | Library | Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrup… |
-| [break-ui](../library/ui-styles/break-ui/SKILL.md) | Library | Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers — then render it … |
-| [design-taste-frontend](../library/ui-styles/design-taste-frontend/SKILL.md) | Library | tasteskill 2.5.1, the anti-slop frontend skill. Builds professional company websites at the level of figma.com and x.ai: plain copy in a voice of its own, one system, one section per screen, equal edges, real photograph… |
-| [frontend-ui-engineering](../library/ui-styles/frontend-ui-engineering/SKILL.md) | Library | Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, creating components, implementing layouts, meeting WCAG accessibility requirements, managing state,… |
-| [mobile-native](../library/ui-styles/mobile-native/SKILL.md) | Library | Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate "a website in a browser" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inpu… |
-| [review-animations](../library/ui-styles/review-animations/SKILL.md) | Library | Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned. |
-| [shadcn](../library/ui-styles/shadcn/SKILL.md) | Library | Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI, including chat interfaces. Provides project context, component docs, and usage examples. Applies when working wit… |
+| [find-skills](../library/agent-and-mcp/find-skills/SKILL.md) | Library | Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can...", or express interest in extending capabilities. This skill should be used … |
+| [mcp-builder](../library/agent-and-mcp/mcp-builder/SKILL.md) | Library | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services,… |
+| [writing-for-agents](../library/agent-and-mcp/writing-for-agents/SKILL.md) | Library | Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md. |

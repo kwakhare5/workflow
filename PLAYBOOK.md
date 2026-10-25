@@ -46,12 +46,13 @@ Follow this workflow for non-trivial features, refactors, and bug fixes:
 
 ## 3. On-Demand Library Catalog (`library/`)
 
-Specialized reference guides and tools loaded as needed. See the [complete domain-sorted skill catalog](docs/SKILL-CATALOG.md) for descriptions of all active and library skills.
+Task-grouped reference guides and tools loaded as needed (for example, ask for a "deep clean" to pull `library/deep-clean/`). See the [complete task-sorted skill catalog](docs/SKILL-CATALOG.md) for descriptions of all active and library skills.
 
-* **`ai-infra/` (`3`):** `find-skills`, `mcp-builder`, `writing-for-agents`
-* **`engineering/` (`8`):** `create-verification-skill`, `dont-repeat-yourself`, `maintain-verification-skill`, `no-comments`, `performance-optimization`, `prune-tests`, `security-audit`, `untangle-codebase`
-* **`scraping/` (`1`):** `scrapling-official`
+* **`deep-clean/` (`5`):** `dont-repeat-yourself`, `improve-codebase-architecture`, `no-comments`, `prune-tests`, `untangle-codebase`
+* **`verify-and-audit/` (`5`):** `blast-radius`, `create-verification-skill`, `maintain-verification-skill`, `performance-optimization`, `security-audit`
+* **`ui-and-polish/` (`8`):** `accessibility-engineering`, `animate`, `break-ui`, `design-taste-frontend`, `frontend-ui-engineering`, `mobile-native`, `review-animations`, `shadcn`
+* **`stack/` (`3`):** `supabase`, `supabase-postgres-best-practices`, `vercel-react-best-practices`
 * **`seo-and-marketing/` (`16`):** `build-in-public`, `competitors`, `copywriting`, `programmatic-seo`, `schema`, `seo-audit`, and `10` standalone technical/content SEO skills
-* **`stack-specific/` (`3`):** `supabase`, `supabase-postgres-best-practices`, `vercel-react-best-practices`
-* **`tools/` (`7`):** `blast-radius`, `improve-codebase-architecture`, `prototype`, `show-me`, `to-questionnaire`, `unslop`, `wizard`
-* **`ui-styles/` (`8`):** `accessibility-engineering`, `animate`, `break-ui`, `design-taste-frontend`, `frontend-ui-engineering`, `mobile-native`, `review-animations`, `shadcn`
+* **`scraping/` (`1`):** `scrapling-official`
+* **`thinking-and-writing/` (`5`):** `prototype`, `show-me`, `to-questionnaire`, `unslop`, `wizard`
+* **`agent-and-mcp/` (`3`):** `find-skills`, `mcp-builder`, `writing-for-agents`

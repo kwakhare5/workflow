@@ -9,7 +9,7 @@ A context-lean coding-agent workflow: shared global rules, **13 always-on core s
 Loading 50+ skills into every session wastes context tokens and makes agents confuse unrelated stacks (for example, triggering React or SEO rules inside a Python CLI repo).
 
 1. **Active (`skills/` — 13 skills):** Always auto-discovered by your IDEs. Covers only the universal engineering loop that applies to any codebase.
-2. **Library (`library/` — 46 skills):** Stored locally on disk across 7 specialist domains (`ai-infra`, `engineering`, `scraping`, `seo-and-marketing`, `stack-specific`, `tools`, `ui-styles`). `AGENTS.md` directs agents to check [docs/SKILL-CATALOG.md](docs/SKILL-CATALOG.md) and read only the matching `SKILL.md` when a task needs it.
+2. **Library (`library/` — 46 skills):** Stored locally on disk across 8 task folders (`deep-clean`, `verify-and-audit`, `ui-and-polish`, `stack`, `seo-and-marketing`, `scraping`, `thinking-and-writing`, `agent-and-mcp`). `AGENTS.md` directs agents to check [docs/SKILL-CATALOG.md](docs/SKILL-CATALOG.md) (or load the matching task folder) and read only the skills needed.
 
 ---
 
@@ -40,7 +40,7 @@ grill-with-docs (grilling + domain-modeling)
 | [PLAYBOOK.md](PLAYBOOK.md) | Quick cheat sheet for the engineering loop, active skills, and library domains |
 | [docs/SKILL-CATALOG.md](docs/SKILL-CATALOG.md) | Domain-sorted index of all 13 active and 46 library skills |
 | `skills/` | 13 core engineering-loop skills (auto-loaded) |
-| `library/` | 46 on-demand specialist skills (`ai-infra`, `engineering`, `scraping`, `seo-and-marketing`, `stack-specific`, `tools`, `ui-styles`) |
+| `library/` | 46 on-demand skills grouped by task (`deep-clean`, `verify-and-audit`, `ui-and-polish`, `stack`, `seo-and-marketing`, `scraping`, `thinking-and-writing`, `agent-and-mcp`) |
 | `templates/` | 7 starter files for new repos: `AGENTS.md`, `ARCHITECTURE.md`, `DESIGN.md`, `GLOSSARY.md`, `JOURNAL.md`, `PRD.md`, `TASKS.md` |
 | `scripts/` | PowerShell helpers: `sync-master.ps1`, `setup-links.ps1`, and `init-project.ps1` |
 

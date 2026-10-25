@@ -27,7 +27,7 @@ Master: C:/Users/kwakh/.agents. Project rules go in each project's AGENTS.md.
 ## Skills and helpers
 - Global master: C:/Users/kwakh/.agents
 - Active skills: C:/Users/kwakh/.agents/skills. Use a relevant skill by name through the current IDE's invocation method.
-- Library skills: C:/Users/kwakh/.agents/library. Find one in C:/Users/kwakh/.agents/docs/SKILL-CATALOG.md and read its `SKILL.md` plus linked resources. They are already local; do not download them.
+- Library skills: C:/Users/kwakh/.agents/library (grouped by task: `deep-clean`, `verify-and-audit`, `ui-and-polish`, `stack`, `seo-and-marketing`, `scraping`, `thinking-and-writing`, `agent-and-mcp`). Find one in C:/Users/kwakh/.agents/docs/SKILL-CATALOG.md (or load a requested task folder) and read its `SKILL.md` plus linked resources. They are already local; do not download them.
 - Put project-only skills in `.agents/skills`, never in C:/Users/kwakh/.agents.
 - Skills explain how to do work; they do not expand the task or grant permission for extra actions.
 - Use only skills that fit the task. If a skill calls for an action outside the approved scope, skip it or ask me first.
