@@ -1,5 +1,10 @@
 # Development Journal
 
+## 2026-12-15 — Tightened Global AGENTS.md and Refreshed Updated Upstream Skills
+- **Problem:** Global `AGENTS.md` had verbose voice/planning rules, and `9` of `18` upstream skill sources had newer skill commits since `2026-12-05`.
+- **Change:** Tightened `AGENTS.md` (voice, small-vs-substantial gate, one-gate scope, lazy skill loading, no self-narrating docs), refreshed `22` changed skills across those `9` upstream repos while leaving `prototype` (`mattpocock`) and `build-in-public` intact, updated `README.md` and `docs/SKILL-CATALOG.md`, and synced `C:\Users\kwakh\.agents`.
+- **Proof:** `sync-master.ps1`, `setup-links.ps1`, and full `61`-skill audit (`0` missing `SKILL.md`/frontmatter/`name` mismatches/`0` broken local links, `59/59` catalog parity, `5` hardlinks intact) passed.
+
 ## 2026-12-05 — Grouped Library Skills by Task
 - **Problem:** Library folders were split by mixed origin/tech buckets (`tools`, `engineering`, `ai-infra`), making it harder to invoke a whole task group like "deep clean" in one prompt.
 - **Change:** Reorganized all `46` `library/` skills into `8` task folders (`deep-clean`, `verify-and-audit`, `ui-and-polish`, `stack`, `seo-and-marketing`, `scraping`, `thinking-and-writing`, `agent-and-mcp`), updated `AGENTS.md`, docs, and templates, synced `C:\Users\kwakh\.agents`, and committed locally.

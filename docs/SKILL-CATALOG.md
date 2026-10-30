@@ -104,6 +104,6 @@ Descriptions come from each skill's current entry file. Read the linked folder f
 
 | Skill | Location | What it does |
 |---|---|---|
-| [find-skills](../library/agent-and-mcp/find-skills/SKILL.md) | Library | Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can...", or express interest in extending capabilities. This skill should be used … |
+| [find-skills](../library/agent-and-mcp/find-skills/SKILL.md) | Library | Helps users discover and install agent skills. Use when the user asks to find or install a skill, or asks whether one exists for a task. Skip ordinary how-to questions that need no new capability. |
 | [mcp-builder](../library/agent-and-mcp/mcp-builder/SKILL.md) | Library | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services,… |
 | [writing-for-agents](../library/agent-and-mcp/writing-for-agents/SKILL.md) | Library | Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md. |
