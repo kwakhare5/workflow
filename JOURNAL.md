@@ -2,8 +2,8 @@
 
 ## 2026-12-15 — Tightened Global AGENTS.md, Updated Upstream Skills, and Cleaned Dead Refs
 - **Problem:** Global `AGENTS.md` had verbose voice/planning rules, `9` of `18` upstream skill sources had newer skill commits, and `14` skill files still pointed to pruned skills (`setup-matt-pocock-skills`, `choreograph`, `site-architecture`, `ai-seo`, `google-search-console`) or `linkdr` promos.
-- **Change:** Tightened `AGENTS.md`, refreshed `22` changed skills across those `9` repos (leaving `prototype` and `build-in-public` intact), patched all `14` files to remove dead skill/MCP refs, updated `README.md` and `docs/SKILL-CATALOG.md`, and synced `C:\Users\kwakh\.agents`.
-- **Proof:** `sync-master.ps1`, `setup-links.ps1`, and full `61`-skill + cross-skill ref audit (`0` missing `SKILL.md`, `0` broken local links, `0` dead action/ref pointers, `5` hardlinks intact) passed.
+- **Change:** Tightened `AGENTS.md`, refreshed `22` changed skills across those `9` repos (leaving `prototype` and `build-in-public` intact), patched all `14` files to remove dead skill/MCP refs, rewrote `README.md`, updated `docs/SKILL-CATALOG.md`, added `library/` and `docs/` junctions across all `4` harnesses in `setup-links.ps1`, fixed `sync-master.ps1` `-File` default, and synced `C:\Users\kwakh\.agents`.
+- **Proof:** `powershell -File .\scripts\sync-master.ps1`, `setup-links.ps1` (`17` junctions + `4` hardlinks OK), and full `61`-skill + cross-skill ref audit (`0` missing `SKILL.md`, `0` broken local links, `0` dead action/ref pointers, `5` hardlinks intact) passed.
 
 ## 2026-12-05 — Grouped Library Skills by Task
 - **Problem:** Library folders were split by mixed origin/tech buckets (`tools`, `engineering`, `ai-infra`), making it harder to invoke a whole task group like "deep clean" in one prompt.
