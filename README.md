@@ -1,65 +1,33 @@
 # workflow
 
-Shared global rules, **13 always-on core skills**, **46 on-demand library skills**, and **7 project starter templates**, synced from one master copy across **Codex**, **Claude Code**, **Antigravity (Gemini)**, and **Qoder** on Windows.
+A curated, context-lean collection of global agent rules (`AGENTS.md`), **13 always-on core skills**, **46 on-demand specialist library skills**, and **7 project starter templates**.
 
-## Why This Exists
+## What This Repo Is
 
-Loading 50+ skills into every session wastes context and makes agents trigger irrelevant stack or marketing rules. Keeping separate rule files per tool causes drift.
+Loading 50+ skills into every session wastes context tokens and triggers unrelated stack or marketing rules on the wrong repo. This repository separates instructions into two tiers:
 
-This repo solves both with a two-tier skill layout and NTFS links:
+- **`skills/` (13 active core skills):** Universal engineering-loop skills meant to stay auto-loaded (`grilling`, `grill-with-docs`, `domain-modeling`, `codebase-design`, `to-spec`, `to-tickets`, `using-git-worktrees`, `tdd`, `implement-spec`, `diagnosing-bugs`, `code-review`, `pr`, `handoff`).
+- **`library/` (46 on-demand skills across 8 task groups):** Specialist skills kept separate from `skills/` so harnesses do not auto-load them on every prompt. Agents consult [docs/SKILL-CATALOG.md](docs/SKILL-CATALOG.md) and read only the skill or task folder needed:
+  - `deep-clean` — DRY cleanup, architecture review, comment/suppression audits, test pruning
+  - `verify-and-audit` — blast-radius checks, verification skill generation/maintenance, performance, security audit
+  - `ui-and-polish` — accessibility, motion, mobile-native polish, UI stress-testing, shadcn/ui, design craft
+  - `stack` — React/Next.js, Postgres, and Supabase best practices
+  - `seo-and-marketing` — technical/on-page/programmatic SEO, schema, copywriting, domain migration, blog/PR workflows
+  - `scraping` — Scrapling fetching, stealth browser, and spider workflows
+  - `thinking-and-writing` — prototyping, visual explainers, questionnaires, de-slopping, interactive setup wizards
+  - `agent-and-mcp` — skill discovery, MCP server building, writing docs for agents
+- **`templates/` (7 starter files):** Minimal templates (`AGENTS.md`, `PRD.md`, `ARCHITECTURE.md`, `DESIGN.md`, `GLOSSARY.md`, `TASKS.md`, `JOURNAL.md`) for bootstrapping a repository's docs and rules.
 
-```text
-D:\workflow (git repo)
-  │
-  ▼  sync-master.ps1
-C:\Users\kwakh\.agents (live local master)
-  ├── AGENTS.md           ──hardlink──▶ ~/.claude/CLAUDE.md, ~/.codex/AGENTS.md,
-  │                                     ~/.qoder/AGENTS.md, ~/.gemini/config/AGENTS.md
-  ├── skills/    (13)     ──junction──▶ <each harness>/skills      (auto-loaded)
-  ├── library/   (46)     ──junction──▶ <each harness>/library     (on-demand only)
-  ├── docs/               ──junction──▶ <each harness>/docs        (SKILL-CATALOG.md)
-  └── templates/ (7)      ──junction──▶ <each harness>/templates   (project starters)
-```
+## Repository Contents
 
-- **Active (`skills/` — 13 skills):** Auto-discovered by every IDE for the core engineering loop: grilling, domain modeling, codebase design, specs, tickets, worktrees, TDD, debugging, code review, PRs, and handoffs.
-- **Library (`library/` — 46 skills):** Organized into `8` task folders (`deep-clean`, `verify-and-audit`, `ui-and-polish`, `stack`, `seo-and-marketing`, `scraping`, `thinking-and-writing`, `agent-and-mcp`). Placed beside `skills/` (never inside it) so harnesses don't auto-load them, while `AGENTS.md` and `docs/SKILL-CATALOG.md` route agents to them on demand.
-- **Templates (`templates/` — 7 files):** Thin starter files (`AGENTS.md`, `PRD.md`, `ARCHITECTURE.md`, `DESIGN.md`, `GLOSSARY.md`, `TASKS.md`, `JOURNAL.md`) for new repositories.
-
-## Setup (Windows)
-
-```powershell
-# 1. Mirror this repo into %USERPROFILE%\.agents (preserves IDE .system skills)
-.\scripts\sync-master.ps1
-
-# 2. Create NTFS hardlinks (rules) and junctions (skills, library, docs, templates)
-.\scripts\setup-links.ps1
-```
-
-Editing `AGENTS.md` in `C:\Users\kwakh\.agents` updates all linked harnesses in place. For skill, library, or doc edits, edit in `D:\workflow` and run `.\scripts\sync-master.ps1`.
-
-## Starting a New Project
-
-```powershell
-# Copy core starters (AGENTS.md, TASKS.md, JOURNAL.md) without overwriting existing files
-.\scripts\init-project.ps1 -ProjectPath D:\my-project
-
-# Or copy all 7 templates
-.\scripts\init-project.ps1 -ProjectPath D:\my-project -All
-```
-
-Project-specific skills live in `<repo>\.agents\skills\`, not in the global `skills/` folder.
-
-## Repository Layout
-
-| Path | Purpose |
+| Path | Description |
 |---|---|
-| [AGENTS.md](AGENTS.md) | Global rules (voice, small-vs-substantial flow, one-gate scope, safety, docs) |
-| [PLAYBOOK.md](PLAYBOOK.md) | Cheat sheet for the engineering loop and library groups |
-| [docs/SKILL-CATALOG.md](docs/SKILL-CATALOG.md) | Index of all `13` active and `46` library skills |
-| `skills/` | `13` auto-loaded core engineering skills |
-| `library/` | `46` on-demand specialist skills across `8` task folders |
-| `templates/` | `7` starter files for new repositories |
-| `scripts/` | `sync-master.ps1`, `setup-links.ps1`, `init-project.ps1` |
+| [AGENTS.md](AGENTS.md) | Global rules covering response voice, small-vs-substantial workflow, scope gates, safety, and docs |
+| [PLAYBOOK.md](PLAYBOOK.md) | Quick reference for the engineering loop and library groups |
+| [docs/SKILL-CATALOG.md](docs/SKILL-CATALOG.md) | Full index of all `13` active and `46` library skills |
+| `skills/` | `13` core engineering-loop skills |
+| `library/` | `46` specialist skills grouped by task (`8` folders) |
+| `templates/` | `7` starter markdown templates for new repositories |
 
 ## Sources and Credits
 
