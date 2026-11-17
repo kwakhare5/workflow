@@ -24,7 +24,7 @@ Master: C:/Users/kwakh/.agents. Project rules go in each project's AGENTS.md.
 
 ## Skills and helpers
 - Global master: C:/Users/kwakh/.agents
-- Use a skill that fits from `skills/`; library skills are local in `library/` (do not download them) and indexed in `docs/SKILL-CATALOG.md`. Read `SKILL.md` first and a reference file only when it points there. Do not announce which skill you are using.
+- Use a skill that fits from `skills/`; library skills are local in `library/` (do not download them) and indexed in `docs/SKILL-CATALOG.md`. Read `SKILL.md` first and a reference file only when it points there. Always announce which skill(s) you are using, or state explicitly that no skill is being used.
 - Put project-only skills in `.agents/skills`, never in C:/Users/kwakh/.agents.
 - If two skills conflict, the one closer to the actual files wins. A skill never expands the task or grants permission.
 - Delegate multi-step work; skip subagents for small 1-2 file tasks. Give read-only explorer and reviewer fresh context, isolated worktrees for parallel builders (one writer per file), and pointers instead of chat dumps. Check their claims and diffs yourself. Do not describe your orchestration in the reply.
