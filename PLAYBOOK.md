@@ -13,12 +13,11 @@ Follow this workflow for non-trivial features, refactors, and bug fixes:
 2. Design Seams     -->  skill: codebase-design
 3. Lock Spec        -->  skill: to-spec (/to-spec)
 4. Create Tickets   -->  skill: to-tickets (/to-tickets)
-5. Isolate Branch   -->  skill: using-git-worktrees
-6. Build Test-First -->  skill: tdd (/tdd) & skill: implement-spec
-7. Debug / Repro    -->  skill: diagnosing-bugs (/diagnosing-bugs)
-8. Code Review      -->  skill: code-review (/code-review)
-9. Ship             -->  skill: pr (/pr)
-10. Handoff         -->  skill: handoff (/handoff)
+5. Isolate & Build  -->  skill: using-git-worktrees, tdd (/tdd), implement-spec
+6. Debug / Repro    -->  skill: diagnosing-bugs (/diagnosing-bugs)
+7. Code Review      -->  skill: code-review (/code-review)
+8. Ship             -->  skill: pr (/pr)
+9. Handoff          -->  skill: handoff (/handoff)
 ```
 
 | Step | Skill & Command | What It Does | Example Prompt |
