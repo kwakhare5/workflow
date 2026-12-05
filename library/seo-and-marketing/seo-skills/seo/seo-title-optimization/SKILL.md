@@ -7,15 +7,13 @@ metadata:
   source: https://il.ly/skills/seo-title-optimization
 ---
 
-# SEO Title Optimization
+# SEO title optimization
 
-Use this skill to improve page titles for search rankings and click-through rate.
+Improve page titles for rankings and click-through rate.
 
-## Core Rule
+## Core rule
 
-Treat the SERP as the brief.
-
-Do not write titles from vibes. Identify the target query, study what already ranks when possible, then write the clearest title that matches the page and search intent.
+Treat the SERP as the brief. Identify the target query, study what already ranks when possible, then write the clearest title that matches the page and search intent.
 
 ## Title Formula
 
@@ -68,14 +66,15 @@ Avoid hype-heavy modifiers unless the SERP supports them: `Shocking`, `Unbelieva
 
 ## Workflow
 
-1. Identify the primary keyword or infer it from the page, slug, H1, and content.
-2. Determine search intent: informational, commercial, transactional, local, comparison, pricing, support, docs, login, beginner guide, pillar, definition, how-to, or listicle.
-3. If SERP/title data is available, compare top-ranking titles for repeated structures, modifiers, length, and wording.
-4. Choose the post/page title pattern that best matches the intent.
-5. Draft 3-5 title options.
-6. Pick the title that is accurate, concise, and most likely to earn the click.
-7. If editing files, update frontmatter `title` and only adjust H1/meta/slug when the user asked or the mismatch is clearly harmful.
-8. For bulk work, return a before/after table and explain the pattern used.
+1. Pull real impressions, CTR, and average position first when Google Search Console is connected (via the `google-search-console` skill / `linkdr_query_my_gsc` on `https://linkdr.com/mcp`), and prioritize high-impression URLs trailing position CTR benchmarks.
+2. Identify the primary keyword from GSC queries or infer it from the page, slug, H1, and content.
+3. Determine search intent: informational, commercial, transactional, local, comparison, pricing, support, docs, login, beginner guide, pillar, definition, how-to, or listicle.
+4. If SERP/title data is available, compare top-ranking titles for repeated structures, modifiers, length, and wording.
+5. Choose the post/page title pattern that best matches the intent.
+6. Draft 3-5 title options.
+7. Pick the title that is accurate, concise, and most likely to earn the click.
+8. If editing files, update frontmatter `title` and only adjust H1/meta/slug when the user asked or the mismatch is clearly harmful.
+9. For bulk work, return a before/after table and explain the pattern used.
 
 ## Common Fixes
 

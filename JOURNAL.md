@@ -1,5 +1,15 @@
 # Development Journal
 
+## 2026-12-05 — Refreshed Skill Packages and Aligned Names
+- **Problem:** Local skill packages had stale instructions and mismatched names compared with their upstream source folders.
+- **Change:** Replaced 84 complete skill folders from current upstream checkouts, removed `ketchup` and `setup-matt-pocock-skills`, aligned four folder names, and regenerated the domain catalog. Kept the user-owned `build-in-public` skill for later refinement.
+- **Proof:** 27 active and 58 library skills; 85 unique names; no duplicates or folder/name mismatches; catalog paths resolve; source revisions and policy conflicts documented.
+
+## 2026-12-04 — Curated and Refreshed the Skill Collection
+- **Problem:** The active set and library needed to match the approved shortlist, and several local entry files lagged verified upstream snapshots.
+- **Change:** Added approved skills, refreshed source-mapped entry files, organized 27 active and 60 specialist skills, consolidated duplicate `directory-submissions` while retaining its unique references, and documented source provenance and local adaptations.
+- **Proof:** 87 skill names across both folders with no duplicate names; 32 Illyism SEO skills; current catalog and setup notes record the verified sources and five skills whose canonical source still needs confirmation.
+
 ## 2026-10-01 — Flat Architecture & Standalone Craft Skill Curation
 
 ### Work Card: Eradicating AI Slop & Curating 95 Uncompressed Elite Skills
