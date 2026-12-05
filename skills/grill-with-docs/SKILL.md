@@ -4,4 +4,4 @@ description: A relentless interview to sharpen a plan or design, which also crea
 disable-model-invocation: true
 ---
 
-Use `grill-with-docs` for the interview and `domain-modeling` when terminology or a glossary needs work.
+Run both `grilling` and `domain-modeling` together (load them through the current client or read their `SKILL.md` files when not auto-loaded).
