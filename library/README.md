@@ -1,15 +1,16 @@
 # Skill library
 
-The library contains 46 on-demand specialist skills across 7 domains. Load one when a task matches its expertise, and use [the full skill catalog](../docs/SKILL-CATALOG.md) to find skills by purpose.
+The library contains 46 on-demand specialist skills organized into 8 task folders so you can point an agent directly at a task (for example, "run a deep clean" -> `deep-clean/`). See [the full skill catalog](../docs/SKILL-CATALOG.md) for descriptions.
 
-## Domains
+## Task Folders
 
-- **ai-infra/** (`3`) — Skill discovery (`find-skills`), MCP server building (`mcp-builder`), and agent documentation (`writing-for-agents`).
-- **engineering/** (`8`) — Verification skill generators, DRY deduplication, comment/suppression audits (`no-comments`), performance, test pruning, security audits, and codebase untangling.
-- **scraping/** (`1`) — Web scraping with Python Scrapling (`scrapling-official`).
-- **seo-and-marketing/** (`16`) — Audits, copywriting, competitors, programmatic SEO, schema, on-page, internal linking, proof KB, image SEO, domain migration, and build-in-public.
-- **stack-specific/** (`3`) — Supabase platform, Postgres best practices, and Vercel React/Next.js patterns.
-- **tools/** (`7`) — Diff blast-radius checks, architecture reports, throwaway prototypes, visual explanations, questionnaires, prose unslopping, and setup wizards.
-- **ui-styles/** (`8`) — Accessibility audits, frontend UI patterns, design taste, shadcn/ui, mobile-web polish, UI stress-testing, and animations.
+- **deep-clean/** (`5`) — Refactor, untangle, deduplicate, prune dead tests, and strip redundant comments (`dont-repeat-yourself`, `improve-codebase-architecture`, `no-comments`, `prune-tests`, `untangle-codebase`).
+- **verify-and-audit/** (`5`) — Verify live app behavior, prove diff safety, and audit performance or security (`blast-radius`, `create-verification-skill`, `maintain-verification-skill`, `performance-optimization`, `security-audit`).
+- **ui-and-polish/** (`8`) — Build, style, animate, stress-test, and fix accessibility in UI (`accessibility-engineering`, `animate`, `break-ui`, `design-taste-frontend`, `frontend-ui-engineering`, `mobile-native`, `review-animations`, `shadcn`).
+- **stack/** (`3`) — Supabase, Postgres, and React/Next.js specialist rules (`supabase`, `supabase-postgres-best-practices`, `vercel-react-best-practices`).
+- **seo-and-marketing/** (`16`) — Technical/on-page SEO, copywriting, competitors, programmatic pages, proof KB, and build-in-public.
+- **scraping/** (`1`) — Scrape and extract web data (`scrapling-official`).
+- **thinking-and-writing/** (`5`) — Prototype ideas, explain code visually, write questionnaires/wizards, and de-slop prose (`prototype`, `show-me`, `to-questionnaire`, `unslop`, `wizard`).
+- **agent-and-mcp/** (`3`) — Build MCP servers, write agent docs, and discover external skills (`find-skills`, `mcp-builder`, `writing-for-agents`).
 
-Each skill name appears once across `skills/` and `library/`. Active skills live under `skills/`; specialist and occasional skills live here.
+Each skill name appears once across `skills/` and `library/`. Active skills live under `skills/`; task-specific skills live here.

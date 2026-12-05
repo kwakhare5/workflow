@@ -29,7 +29,7 @@ Global rules: follow `C:\Users\kwakh\.agents\AGENTS.md` first. This file adds pr
 
 ## Verification
 - Automated checks: `<exact test, typecheck, lint, and build commands>`
-- Project verification skill (optional): `.agents/skills/verify-<project>/` (or `.claude/skills/verify-<project>/`), generated via `library/engineering/create-verification-skill` and maintained via `maintain-verification-skill`.
+- Project verification skill (optional): `.agents/skills/verify-<project>/` (or `.claude/skills/verify-<project>/`), generated via `library/verify-and-audit/create-verification-skill` and maintained via `maintain-verification-skill`.
 - Exercise changed behavior directly and report exact commands and output.
 
 ## Project stops

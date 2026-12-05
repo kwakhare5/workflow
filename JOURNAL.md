@@ -1,5 +1,10 @@
 # Development Journal
 
+## 2026-12-05 — Grouped Library Skills by Task
+- **Problem:** Library folders were split by mixed origin/tech buckets (`tools`, `engineering`, `ai-infra`), making it harder to invoke a whole task group like "deep clean" in one prompt.
+- **Change:** Reorganized all `46` `library/` skills into `8` task folders (`deep-clean`, `verify-and-audit`, `ui-and-polish`, `stack`, `seo-and-marketing`, `scraping`, `thinking-and-writing`, `agent-and-mcp`), updated `AGENTS.md`, docs, and templates, synced `C:\Users\kwakh\.agents`, and committed locally.
+- **Proof:** `.\scripts\sync-master.ps1` passed (`Active=13, Library=46, Templates=7`, `5` hardlinks intact); clean local commit on `main`.
+
 ## 2026-12-05 — Redesigned Templates, Flattened Library, and Cleaned Workspace
 - **Problem:** `docs/setup` was stale, `library/seo-and-marketing/seo-skills/` held unused plugin wrappers, `templates/` had hardcoded SaaS/dark-theme assumptions and stale skill refs, and `.scratch/` held `267 MB` of old backups.
 - **Change:** Removed `docs/setup` and `seo-skills` wrapper metadata, flattened all `16` SEO/marketing skills under `library/seo-and-marketing/`, updated `library/README.md` and `docs/SKILL-CATALOG.md`, redesigned `6` starter templates, synced `C:\Users\kwakh\.agents` (including `templates/`), and cleared `.scratch/`.
