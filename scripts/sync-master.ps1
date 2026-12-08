@@ -48,6 +48,13 @@ if ($dActive -ne $cActive -or $dLib -ne $cLib -or $dTpl -ne $cTpl) {
   throw "Parity check failed: Source=($dActive/$dLib/$dTpl) vs Master=($cActive/$cLib/$cTpl)"
 }
 
+$expectedMaster = @("AGENTS.md", "PLAYBOOK.md", "README.md", "docs", "library", "skills", "templates")
+$extras = Get-ChildItem -LiteralPath $Master -Force | Where-Object { $expectedMaster -notcontains $_.Name }
+if ($extras) {
+  $names = ($extras | ForEach-Object { $_.Name }) -join ", "
+  Write-Warning "Unexpected items in $Master (likely written by a CLI installer): $names"
+}
+
 Write-Output "Synced cleanly: Active=$cActive, Library=$cLib, Templates=$cTpl"
 Write-Output "Hardlinks on $masterAgents`:"
 & fsutil hardlink list $masterAgents
