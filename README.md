@@ -1,12 +1,12 @@
 # workflow
 
-A curated, context-lean collection of global agent rules (`AGENTS.md`), **13 always-on core skills**, **46 on-demand specialist library skills**, and **7 project starter templates**.
+A curated, context-lean collection of global agent rules (`AGENTS.md`), **14 always-on core skills**, **46 on-demand specialist library skills**, and **7 project starter templates**.
 
 ## What This Repo Is
 
 Loading 50+ skills into every session wastes context tokens and triggers unrelated stack or marketing rules on the wrong repo. This repository separates instructions into two tiers:
 
-- **`skills/` (13 active core skills):** Universal engineering-loop skills meant to stay auto-loaded (`grilling`, `grill-with-docs`, `domain-modeling`, `codebase-design`, `to-spec`, `to-tickets`, `using-git-worktrees`, `tdd`, `implement-spec`, `diagnosing-bugs`, `code-review`, `pr`, `handoff`).
+- **`skills/` (14 active core skills):** Universal engineering-loop skills meant to stay auto-loaded (`grilling`, `grill-with-docs`, `domain-modeling`, `codebase-design`, `to-spec`, `to-tickets`, `using-git-worktrees`, `tdd`, `implement-spec`, `diagnosing-bugs`, `code-review`, `pr`, `handoff`, `subagents`).
 - **`library/` (46 on-demand skills across 8 task groups):** Specialist skills kept separate from `skills/` so harnesses do not auto-load them on every prompt. Agents consult [docs/SKILL-CATALOG.md](docs/SKILL-CATALOG.md) and read only the skill or task folder needed:
   - `deep-clean` — DRY cleanup, architecture review, comment/suppression audits, test pruning
   - `verify-and-audit` — blast-radius checks, verification skill generation/maintenance, performance, security audit
@@ -24,8 +24,8 @@ Loading 50+ skills into every session wastes context tokens and triggers unrelat
 |---|---|
 | [AGENTS.md](AGENTS.md) | Global rules covering response voice, small-vs-substantial workflow, scope gates, safety, and docs |
 | [PLAYBOOK.md](PLAYBOOK.md) | Quick reference for the engineering loop and library groups |
-| [docs/SKILL-CATALOG.md](docs/SKILL-CATALOG.md) | Full index of all `13` active and `46` library skills |
-| `skills/` | `13` core engineering-loop skills |
+| [docs/SKILL-CATALOG.md](docs/SKILL-CATALOG.md) | Full index of all `14` active and `46` library skills |
+| `skills/` | `14` core engineering-loop skills |
 | `library/` | `46` specialist skills grouped by task (`8` folders) |
 | `templates/` | `7` starter markdown templates for new repositories |
 

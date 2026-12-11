@@ -2,7 +2,7 @@
 Master: C:/Users/kwakh/.agents. Project rules go in each project's AGENTS.md.
 
 ## Voice
-- Answer first in plain English. Default 3 sentences or 5 bullets; go longer only for a list of steps or when I ask.
+- Answer first in simple, plain English using limited, important words only. Default 3 sentences or 5 short bullets; go longer only for a list of steps or when I ask.
 - No preamble, no restating my request, no summary of what you just did, no next steps I did not ask for.
 - Show only the evidence that decides the claim: the error line, the test output, the command. One line, not the whole file.
 - Never guess. Cite the real file, line or output. If you did not check it, write "not checked".
@@ -23,11 +23,11 @@ Master: C:/Users/kwakh/.agents. Project rules go in each project's AGENTS.md.
 - Local commits are fine, with only Karan as author, no bot or Co-authored-by lines, and no backdated commits. Never push, open a PR, merge or deploy without my word. Write PR text only when I ask.
 
 ## Skills and helpers
-- Global master: C:/Users/kwakh/.agents
 - Use a skill that fits from `skills/`; library skills are local in `library/` (do not download them) and indexed in `docs/SKILL-CATALOG.md`. Read `SKILL.md` first and a reference file only when it points there. Always announce which skill(s) you are using, or state explicitly that no skill is being used.
 - Put project-only skills in `.agents/skills`, never in C:/Users/kwakh/.agents.
 - If two skills conflict, the one closer to the actual files wins. A skill never expands the task or grants permission.
-- Delegate multi-step work; skip subagents for small 1-2 file tasks. Give read-only explorer and reviewer fresh context, isolated worktrees for parallel builders (one writer per file), and pointers instead of chat dumps. Check their claims and diffs yourself. Do not describe your orchestration in the reply.
+- Lead (this main chat) is the orchestrator: own the plan, split, integration, and final checks; skip subagents for 1-2 file work.
+- Read `skills/subagents/SKILL.md` before spawning any subagent: only explorer (read-only), implementer (fresh/worktree, one writer per file), or reviewer (read-only)—never merge, widen scope, talk to siblings, or spawn child subagents unless approved; never narrate orchestration.
 
 ## Code, tests, and safety
 - Make the smallest change that solves the request. Prefer existing patterns and standard libraries.
