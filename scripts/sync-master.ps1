@@ -33,7 +33,6 @@ Invoke-Mirror (Join-Path $Source "docs")      (Join-Path $Master "docs")
 Invoke-Mirror (Join-Path $Source "templates") (Join-Path $Master "templates")
 
 Copy-Item -LiteralPath (Join-Path $Source "README.md")   -Destination (Join-Path $Master "README.md")   -Force
-Copy-Item -LiteralPath (Join-Path $Source "PLAYBOOK.md") -Destination (Join-Path $Master "PLAYBOOK.md") -Force
 
 # Write AGENTS.md in-place so existing NTFS hardlinks across IDEs stay intact.
 $masterAgents = Join-Path $Master "AGENTS.md"
@@ -67,7 +66,7 @@ if (Test-Path $drive) {
   Write-Output "Drive mirrored: Active=$dActive, Library=$dLib"
 }
 
-$expectedMaster = @("AGENTS.md", "PLAYBOOK.md", "README.md", "docs", "library", "skills", "templates")
+$expectedMaster = @("AGENTS.md", "README.md", "docs", "library", "skills", "templates")
 $extras = Get-ChildItem -LiteralPath $Master -Force | Where-Object { $expectedMaster -notcontains $_.Name }
 if ($extras) {
   $names = ($extras | ForEach-Object { $_.Name }) -join ", "

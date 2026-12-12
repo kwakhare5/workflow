@@ -23,7 +23,6 @@ Loading 50+ skills into every session wastes context tokens and triggers unrelat
 | Path | Description |
 |---|---|
 | [AGENTS.md](AGENTS.md) | Global rules covering response voice, small-vs-substantial workflow, scope gates, safety, and docs |
-| [PLAYBOOK.md](PLAYBOOK.md) | Quick reference for the engineering loop and library groups |
 | [docs/SKILL-CATALOG.md](docs/SKILL-CATALOG.md) | Full index of all `14` active and `46` library skills |
 | `skills/` | `14` core engineering-loop skills |
 | `library/` | `46` specialist skills grouped by task (`8` folders) |

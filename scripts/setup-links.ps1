@@ -57,29 +57,23 @@ function Ensure-Hardlink([string]$LinkPath, [string]$TargetFile) {
   Write-Output "Created hardlink: $LinkPath -> $TargetFile"
 }
 
-# Codex reads ~/.agents directly, plus ~/.codex links
 Ensure-Junction (Join-Path $env:USERPROFILE ".claude\skills")        $masterSkills
 Ensure-Junction (Join-Path $env:USERPROFILE ".qoder\skills")         $masterSkills
 Ensure-Junction (Join-Path $env:USERPROFILE ".gemini\config\skills") $masterSkills
 Ensure-Junction (Join-Path $env:USERPROFILE ".gemini\skills")        $masterSkills
-Ensure-Junction (Join-Path $env:USERPROFILE ".codex\skills")         $masterSkills
 
 Ensure-Junction (Join-Path $env:USERPROFILE ".claude\library")        $masterLibrary
-Ensure-Junction (Join-Path $env:USERPROFILE ".codex\library")         $masterLibrary
 Ensure-Junction (Join-Path $env:USERPROFILE ".qoder\library")         $masterLibrary
 Ensure-Junction (Join-Path $env:USERPROFILE ".gemini\config\library") $masterLibrary
 
 Ensure-Junction (Join-Path $env:USERPROFILE ".claude\docs")           $masterDocs
-Ensure-Junction (Join-Path $env:USERPROFILE ".codex\docs")            $masterDocs
 Ensure-Junction (Join-Path $env:USERPROFILE ".qoder\docs")            $masterDocs
 Ensure-Junction (Join-Path $env:USERPROFILE ".gemini\config\docs")    $masterDocs
 
 Ensure-Junction (Join-Path $env:USERPROFILE ".claude\templates")        $masterTemplates
-Ensure-Junction (Join-Path $env:USERPROFILE ".codex\templates")         $masterTemplates
 Ensure-Junction (Join-Path $env:USERPROFILE ".qoder\templates")         $masterTemplates
 Ensure-Junction (Join-Path $env:USERPROFILE ".gemini\config\templates") $masterTemplates
 
 Ensure-Hardlink (Join-Path $env:USERPROFILE ".claude\CLAUDE.md")        $masterAgents
-Ensure-Hardlink (Join-Path $env:USERPROFILE ".codex\AGENTS.md")         $masterAgents
 Ensure-Hardlink (Join-Path $env:USERPROFILE ".qoder\AGENTS.md")         $masterAgents
 Ensure-Hardlink (Join-Path $env:USERPROFILE ".gemini\config\AGENTS.md") $masterAgents

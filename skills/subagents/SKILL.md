@@ -5,7 +5,7 @@ description: Use when spawning subagents, to give each role the right model and 
 
 # Subagents
 
-Give each subagent the model for its role, and keep it inside that role. A model the user names always overrides the table.
+Give each subagent the model for its role, and keep it inside that role. A model the user names always overrides the table. Lead keeps its active model and passes each role's model when spawning subagents; if a harness cannot set a model per subagent, use the active model instead of failing.
 
 | Role | Model | Effort | Machine | What it may do |
 | - | - | - | - | - |
@@ -20,13 +20,13 @@ This main chat is the **Lead (orchestrator)**. It owns the plan, split, integrat
 
 - Plan and split first; give fresh, pointer-only prompts (`file:line`, boundary, constraints, verify command)—subagents never see this chat history.
 - Subagents never merge, never change the plan, never widen scope. Wrong slices return to Lead to re-plan.
-- Lead reads every diff, runs the final check itself, and decides what ships.
+- Lead reads every diff, merges completed ticket branches locally into the integration branch (no separate merger subagent needed), runs the final check itself, and decides what ships.
 - Siblings never talk to or coordinate with each other; all coordination goes through Lead.
 - Subagents never spawn child subagents unless the user explicitly approves nested work.
 
 ## Rules
 
 - When two subagents would touch the same file, run them in order rather than in parallel.
-- Batch spawns within the concurrency cap (max 8); read refused entries instead of looping. Drafts hold no slot.
+- Default to 3–4 parallel subagents (max 8 only for clearly disjoint areas); read refused entries instead of looping. Drafts hold no slot.
 - If a subagent stalls or returns vague output, retry once with exact files and questions; if it fails again, report the failure—never drop a slice silently.
 - Every subagent ends with the same three lines: what changed, what it verified, what is still open.

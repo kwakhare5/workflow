@@ -20,7 +20,7 @@ Global rules: follow `C:\Users\kwakh\.agents\AGENTS.md` first. This file adds pr
 - Load from `C:\Users\kwakh\.agents\docs\SKILL-CATALOG.md` -> `C:\Users\kwakh\.agents\library\` when working in this repo:
   - UI / styling: `<e.g. shadcn, frontend-ui-engineering, design-taste-frontend, accessibility-engineering>`
   - Stack / domain: `<e.g. vercel-react-best-practices, supabase, supabase-postgres-best-practices>`
-- Missing capability: check `skills/`, then `docs/SKILL-CATALOG.md` (`library/`). Only search external skills (`find-skills`) and ask before installing anything.
+- Missing capability: check `C:\Users\kwakh\.agents\skills\`, then `C:\Users\kwakh\.agents\docs\SKILL-CATALOG.md` (`library\`). Only search external skills (`find-skills`) and ask before installing anything.
 
 ## Project rules and invariants
 - Data / domain contracts: `<invariants and gotchas that prevent breakages>`
@@ -29,7 +29,7 @@ Global rules: follow `C:\Users\kwakh\.agents\AGENTS.md` first. This file adds pr
 
 ## Verification
 - Automated checks: `<exact test, typecheck, lint, and build commands>`
-- Project verification skill (optional): `.agents/skills/verify-<project>/` (or `.claude/skills/verify-<project>/`), generated via `library/verify-and-audit/create-verification-skill` and maintained via `maintain-verification-skill`.
+- Project verification skill (optional): `<project>\.agents\skills\verify-<project>\`, generated via `C:\Users\kwakh\.agents\library\verify-and-audit\create-verification-skill` and maintained via `C:\Users\kwakh\.agents\library\verify-and-audit\maintain-verification-skill`.
 - Exercise changed behavior directly and report exact commands and output.
 
 ## Project stops
