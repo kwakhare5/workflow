@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-Creates or verifies Windows NTFS junctions (skills, templates) and hardlinks (AGENTS.md / CLAUDE.md) pointing to %USERPROFILE%\.agents.
+Creates or verifies Windows NTFS junctions (skills, library, docs, templates) and hardlinks (AGENTS.md / CLAUDE.md) pointing to %USERPROFILE%\.agents.
 #>
 [CmdletBinding()]
 param(
@@ -11,9 +11,11 @@ $ErrorActionPreference = "Stop"
 
 $masterAgents    = Join-Path $Master "AGENTS.md"
 $masterSkills    = Join-Path $Master "skills"
+$masterLibrary   = Join-Path $Master "library"
+$masterDocs      = Join-Path $Master "docs"
 $masterTemplates = Join-Path $Master "templates"
 
-foreach ($req in @($masterAgents, $masterSkills, $masterTemplates)) {
+foreach ($req in @($masterAgents, $masterSkills, $masterLibrary, $masterDocs, $masterTemplates)) {
   if (-not (Test-Path $req)) { throw "Master path missing (run sync-master.ps1 first): $req" }
 }
 
@@ -61,6 +63,16 @@ Ensure-Junction (Join-Path $env:USERPROFILE ".qoder\skills")         $masterSkil
 Ensure-Junction (Join-Path $env:USERPROFILE ".gemini\config\skills") $masterSkills
 Ensure-Junction (Join-Path $env:USERPROFILE ".gemini\skills")        $masterSkills
 Ensure-Junction (Join-Path $env:USERPROFILE ".codex\skills")         $masterSkills
+
+Ensure-Junction (Join-Path $env:USERPROFILE ".claude\library")        $masterLibrary
+Ensure-Junction (Join-Path $env:USERPROFILE ".codex\library")         $masterLibrary
+Ensure-Junction (Join-Path $env:USERPROFILE ".qoder\library")         $masterLibrary
+Ensure-Junction (Join-Path $env:USERPROFILE ".gemini\config\library") $masterLibrary
+
+Ensure-Junction (Join-Path $env:USERPROFILE ".claude\docs")           $masterDocs
+Ensure-Junction (Join-Path $env:USERPROFILE ".codex\docs")            $masterDocs
+Ensure-Junction (Join-Path $env:USERPROFILE ".qoder\docs")            $masterDocs
+Ensure-Junction (Join-Path $env:USERPROFILE ".gemini\config\docs")    $masterDocs
 
 Ensure-Junction (Join-Path $env:USERPROFILE ".claude\templates")        $masterTemplates
 Ensure-Junction (Join-Path $env:USERPROFILE ".codex\templates")         $masterTemplates

@@ -4,11 +4,14 @@ Syncs D:\workflow to the live master C:\Users\kwakh\.agents without touching .sy
 #>
 [CmdletBinding()]
 param(
-  [string]$Source = (Split-Path -Parent $PSScriptRoot),
+  [string]$Source = "",
   [string]$Master = (Join-Path $env:USERPROFILE ".agents")
 )
 
 $ErrorActionPreference = "Stop"
+if ([string]::IsNullOrWhiteSpace($Source)) {
+  $Source = Split-Path -Parent $PSScriptRoot
+}
 
 if (-not (Test-Path $Source)) { throw "Source repo not found: $Source" }
 if (-not (Test-Path $Master)) { New-Item -ItemType Directory -Force -Path $Master | Out-Null }
