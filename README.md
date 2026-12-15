@@ -72,21 +72,21 @@ Sync edits from this repo back to `C:\Users\kwakh\.agents` anytime with `.\scrip
 
 | What | Source repo | Commit / Date | License |
 |---|---|---|---|
-| Engineering loop & productivity | https://github.com/mattpocock/skills | 4536c43 (checked 2026-12-05) | MIT |
-| Verification, blast-radius & no-comments | https://github.com/cursor/plugins/tree/main/pstack | a19705b (checked 2026-12-05) | MIT |
-| Accessibility, frontend UI & performance | https://github.com/addyosmani/agent-skills | 57d90c8 (checked 2026-12-05) | MIT |
-| Code cleanup (DRY) | https://github.com/marekkirejczyk/skills | daf174d (checked 2026-12-05) | MIT |
-| Code quality & refactoring | https://github.com/caldoai/skills | d5b68da (checked 2026-12-05) | MIT |
-| Security Audit (Cloudflare) | https://github.com/cloudflare/security-audit-skill | c1c8a8c (checked 2026-12-05) | MIT |
-| Git worktrees | https://github.com/obra/superpowers | 22f0b46 (checked 2026-12-05) | MIT |
-| MCP Builder | https://github.com/anthropics/skills | c82f95b (checked 2026-12-05) | Apache-2.0 / Source |
-| Skill discovery (`find-skills`) | https://github.com/vercel-labs/skills | 71e158f (checked 2026-12-05) | MIT |
-| Visual explanation (`show-me`) | https://github.com/humanlayer/skills | 4d69d20 (checked 2026-12-05) | Apache-2.0 |
-| Technical & Programmatic SEO | https://github.com/Illyism/seo-skills | 8611e46 (checked 2026-12-05) | MIT |
-| Core marketing & copywriting | https://github.com/coreyhaines31/marketingskills | 7f27586 (checked 2026-12-05) | MIT |
-| UI Craft & Motion | https://github.com/emilkowalski/skills | f2a50de (checked 2026-12-05) | MIT |
-| Taste skill | https://github.com/Leonxlnx/taste-skill | 952435f (checked 2026-12-05) | MIT |
-| Scrapling | https://github.com/D4Vinci/Scrapling | 6c61f60 (checked 2026-12-05) | BSD-3-Clause |
-| shadcn/ui | https://github.com/shadcn-ui/ui | f171c8f (checked 2026-12-05) | MIT |
-| Supabase & Postgres | https://github.com/supabase/agent-skills | c9be0e9 (checked 2026-12-05) | MIT |
-| React & Next.js Best Practices | https://github.com/vercel-labs/agent-skills | 5a37a63 (checked 2026-12-05) | MIT |
+| Engineering loop & productivity | https://github.com/mattpocock/skills | 4cf254e (checked 2026-12-15) | MIT |
+| Verification, blast-radius & no-comments | https://github.com/cursor/plugins/tree/main/pstack | a19705b (checked 2026-12-15) | MIT |
+| Accessibility, frontend UI & performance | https://github.com/addyosmani/agent-skills | 57d90c8 (checked 2026-12-15) | MIT |
+| Code cleanup (DRY) | https://github.com/marekkirejczyk/skills | daf174d (checked 2026-12-15) | MIT |
+| Code quality & refactoring | https://github.com/caldoai/skills | d5b68da (checked 2026-12-15) | MIT |
+| Security Audit (Cloudflare) | https://github.com/cloudflare/security-audit-skill | c1c8a8c (checked 2026-12-15) | MIT |
+| Git worktrees | https://github.com/obra/superpowers | 522986d (checked 2026-12-15) | MIT |
+| MCP Builder | https://github.com/anthropics/skills | c82f95b (checked 2026-12-15) | Apache-2.0 / Source |
+| Skill discovery (`find-skills`) | https://github.com/vercel-labs/skills | 589a555 (checked 2026-12-15) | MIT |
+| Visual explanation (`show-me`) | https://github.com/humanlayer/skills | 4d69d20 (checked 2026-12-15) | Apache-2.0 |
+| Technical & Programmatic SEO | https://github.com/Illyism/seo-skills | e234eee (checked 2026-12-15) | MIT |
+| Core marketing & copywriting | https://github.com/coreyhaines31/marketingskills | 913b902 (checked 2026-12-15) | MIT |
+| UI Craft & Motion | https://github.com/emilkowalski/skills | 8660ace (checked 2026-12-15) | MIT |
+| Taste skill | https://github.com/Leonxlnx/taste-skill | 952435f (checked 2026-12-15) | MIT |
+| Scrapling | https://github.com/D4Vinci/Scrapling | 47eb841 (checked 2026-12-15) | BSD-3-Clause |
+| shadcn/ui | https://github.com/shadcn-ui/ui | c666d3c (checked 2026-12-15) | MIT |
+| Supabase & Postgres | https://github.com/supabase/agent-skills | c9be0e9 (checked 2026-12-15) | MIT |
+| React & Next.js Best Practices | https://github.com/vercel-labs/agent-skills | 18e8440 (checked 2026-12-15) | MIT |
