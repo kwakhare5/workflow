@@ -1,6 +1,6 @@
 # Skills catalog
 
-There are **13 active skills** and **46 library skills** (59 unique names). Active skills are available when relevant; library skills are grouped by task so you can load one skill or an entire task folder on demand.
+There are **14 active skills** and **46 library skills** (60 unique names). Active skills are available when relevant; library skills are grouped by task so you can load one skill or an entire task folder on demand.
 
 Descriptions come from each skill's current entry file. Read the linked folder for the complete skill and its supporting files.
 
@@ -17,6 +17,7 @@ Descriptions come from each skill's current entry file. Read the linked folder f
 | [handoff](../skills/handoff/SKILL.md) | Active | Compact the current conversation into a handoff document for another agent to pick up. |
 | [implement-spec](../skills/implement-spec/SKILL.md) | Active | Implement the result of /to-spec and /to-tickets in code. |
 | [pr](../skills/pr/SKILL.md) | Active | Use when writing a PR body. |
+| [subagents](../skills/subagents/SKILL.md) | Active | Use when spawning subagents, to give each role the right model and keep builders, reviewers and explorers in their lane. |
 | [tdd](../skills/tdd/SKILL.md) | Active | Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor", or wants integration tests. |
 | [to-spec](../skills/to-spec/SKILL.md) | Active | Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed. |
 | [to-tickets](../skills/to-tickets/SKILL.md) | Active | Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocki… |
