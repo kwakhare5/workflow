@@ -50,22 +50,6 @@ if ($dActive -ne $cActive -or $dLib -ne $cLib -or $dTpl -ne $cTpl) {
   throw "Parity check failed: Source=($dActive/$dLib/$dTpl) vs Master=($cActive/$cLib/$cTpl)"
 }
 
-# Mirror the same tree into the Capy drive so threads see identical rules and skills.
-$drive = Join-Path $env:USERPROFILE ".capy\drive\user-karan-wakhare"
-if (Test-Path $drive) {
-  $driveArgs = @($Source, $drive, "/MIR", "/NFL", "/NDL", "/NJH", "/NJS",
-    "/XD", (Join-Path $Source ".git"), (Join-Path $Source ".scratch"),
-    "/XF", ".capy-volume-index", ".capy-volume-index.pending")
-  & robocopy @driveArgs | Out-Null
-  if ($LASTEXITCODE -ge 8) { throw "robocopy failed ($LASTEXITCODE): $Source -> $drive" }
-  $dActive = (Get-ChildItem (Join-Path $drive "skills") -Directory | Where-Object { $_.Name -ne ".system" }).Count
-  $dLib    = (Get-ChildItem (Join-Path $drive "library") -Recurse -Filter "SKILL.md").Count
-  if ($dActive -ne $cActive -or $dLib -ne $cLib) {
-    throw "Drive parity check failed: Drive=($dActive/$dLib) vs Master=($cActive/$cLib)"
-  }
-  Write-Output "Drive mirrored: Active=$dActive, Library=$dLib"
-}
-
 $expectedMaster = @("AGENTS.md", "README.md", "docs", "library", "skills", "templates")
 $extras = Get-ChildItem -LiteralPath $Master -Force | Where-Object { $expectedMaster -notcontains $_.Name }
 if ($extras) {
