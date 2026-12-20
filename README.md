@@ -32,21 +32,21 @@ Loading 50+ skills into every session wastes context tokens and triggers unrelat
 
 | What | Source repo | Commit / Date | License |
 |---|---|---|---|
-| Engineering loop & productivity | https://github.com/mattpocock/skills | 4cf254e (checked 2026-12-15) | MIT |
-| Verification, blast-radius & no-comments | https://github.com/cursor/plugins/tree/main/pstack | a19705b (checked 2026-12-15) | MIT |
-| Accessibility, frontend UI & performance | https://github.com/addyosmani/agent-skills | 57d90c8 (checked 2026-12-15) | MIT |
+| Engineering loop & productivity | https://github.com/mattpocock/skills | 6634aff (checked 2026-12-22) | MIT |
+| Verification, blast-radius & no-comments | https://github.com/cursor/plugins/tree/main/pstack | 0e62c98 (checked 2026-12-22) | MIT |
+| Accessibility, frontend UI & performance | https://github.com/addyosmani/agent-skills | 6d9652e (checked 2026-12-22) | MIT |
 | Code cleanup (DRY) | https://github.com/marekkirejczyk/skills | daf174d (checked 2026-12-15) | MIT |
 | Code quality & refactoring | https://github.com/caldoai/skills | d5b68da (checked 2026-12-15) | MIT |
-| Security Audit (Cloudflare) | https://github.com/cloudflare/security-audit-skill | c1c8a8c (checked 2026-12-15) | MIT |
+| Security Audit (Cloudflare) | https://github.com/cloudflare/security-audit-skill | ff8913c (checked 2026-12-22) | MIT |
 | Git worktrees | https://github.com/obra/superpowers | 522986d (checked 2026-12-15) | MIT |
 | MCP Builder | https://github.com/anthropics/skills | c82f95b (checked 2026-12-15) | Apache-2.0 / Source |
-| Skill discovery (`find-skills`) | https://github.com/vercel-labs/skills | 589a555 (checked 2026-12-15) | MIT |
+| Skill discovery (`find-skills`) | https://github.com/vercel-labs/skills | dbf4655 (checked 2026-12-22) | MIT |
 | Visual explanation (`show-me`) | https://github.com/humanlayer/skills | 4d69d20 (checked 2026-12-15) | Apache-2.0 |
-| Technical & Programmatic SEO | https://github.com/Illyism/seo-skills | e234eee (checked 2026-12-15) | MIT |
-| Core marketing & copywriting | https://github.com/coreyhaines31/marketingskills | 913b902 (checked 2026-12-15) | MIT |
-| UI Craft & Motion | https://github.com/emilkowalski/skills | 8660ace (checked 2026-12-15) | MIT |
-| Taste skill | https://github.com/Leonxlnx/taste-skill | 952435f (checked 2026-12-15) | MIT |
-| Scrapling | https://github.com/D4Vinci/Scrapling | 47eb841 (checked 2026-12-15) | BSD-3-Clause |
-| shadcn/ui | https://github.com/shadcn-ui/ui | c666d3c (checked 2026-12-15) | MIT |
+| Technical & Programmatic SEO | https://github.com/Illyism/seo-skills | 2a9cbc6 (checked 2026-12-22) | MIT |
+| Core marketing & copywriting | https://github.com/coreyhaines31/marketingskills | 52e78c7 (checked 2026-12-22) | MIT |
+| UI Craft & Motion | https://github.com/emilkowalski/skills | 82d613b (checked 2026-12-22) | MIT |
+| Taste skill | https://github.com/Leonxlnx/taste-skill | bada7b7 (checked 2026-12-22) | MIT |
+| Scrapling | https://github.com/D4Vinci/Scrapling | b6d1bb2 (checked 2026-12-22) | BSD-3-Clause |
+| shadcn/ui | https://github.com/shadcn-ui/ui | b37b8de (checked 2026-12-22) | MIT |
 | Supabase & Postgres | https://github.com/supabase/agent-skills | c9be0e9 (checked 2026-12-15) | MIT |
 | React & Next.js Best Practices | https://github.com/vercel-labs/agent-skills | 18e8440 (checked 2026-12-15) | MIT |

@@ -1,35 +1,24 @@
 ---
 name: no-comments
-description: "Audit a diff or files for redundant comments, bad lint/type suppressions, and workaround code; fix accepted findings and offer type/test/lint encodings for real constraints."
+description: "Spawn Comment Sicko, fix accepted findings, and offer encodings for claimed constraints."
 disable-model-invocation: true
 ---
 
 # No comments
 
-Hunt redundant comments, bad suppressions, and disguised workarounds in the diff, then fix the root cause or encode real constraints.
+Spawn Comment Sicko. Act on accepted findings.
+
+Defer to Comment Sicko's fresh perspective.
 
 ## Scope
 
-Use the caller's files or diff. Otherwise use the current diff against the base branch (default `main`), including the working tree.
-
-## Auditor rules (fresh-context read-only subagent)
-
-Run a fresh-context read-only subagent over the scope using these exact standards (never let the auditor edit application code):
-
-- **Keep ONLY these exceptions:**
-  - Legal or license headers.
-  - Non-obvious behavior forced by an external dependency, platform, vendor, or protocol we cannot reshape (proven true on a live path after reading nearby code and tracing callers/symbols).
-  - `// prettier-ignore` or lint suppressions only when the rule itself is faulty, pedantic, or style-only.
-  - Doc comments that define a public API contract.
-  - Issue or RFC links that explain a constraint code cannot express.
-- **Kill everything else:** narration, section banners, commented-out dead code, and long workaround justifications. When unsure a keep clause applies, delete the comment.
-- **Flag surprises for reshaping (`MUST KILL`):** Surprises in our own code, `IMPORTANT` / `do not remove` / `too risky` / `fine for now` excuses without external proof, and `eslint-disable` / `@ts-ignore` / `@ts-expect-error` suppressions that hide real bugs, correctness, or safety checks must be marked `MUST KILL` with the exact `file:line` and symbol for rename, extract, typing, or rearchitecture.
+Use the caller's files or diff. Otherwise use the current diff against the base branch, default `main`, including the working tree.
 
 ## Steps
 
-1. Run the read-only auditor subagent on the scope and inspect its findings.
-2. Reject scope escapes, misstated `MUST KILL` reasons, and deletions of proven valid exceptions. Restore deletions only with exact exception proof. Audit missed scoped lint/TypeScript suppressions. If an auditor report is unreliable, rerun once with the specific failure named.
-3. Fix trivial accepted flags directly (delete dead paths, drop unused parameters, use the real API). If any fix needs structural design, sketch the shape using `codebase-design` before editing.
-4. Implement the smallest root-cause fix in scope and remove every named workaround. Never widen the fence or bolt on symptom guards.
-5. For constraint comments (`do not remove`, `do not change wording`, `talk to X before changing`) about internal invariants, offer the cheapest in-scope type, runtime, test, or CI lint check. Wait for user approval before adding new checks; if approved, encode then delete the comment. Otherwise leave external constraints intact or report internal ones open.
-6. Report deletion count, restored keeps, `MUST KILL` root-cause fixes, encoding offers/applied checks, and any open items.
+1. Spawn `Task` with `subagent_type: "comment-sicko"`. Pass the scope. Pick each subagent's reasoning level for the job, per the Subagents section of the **poteto-mode** skill. Do not restate its rules.
+2. Inspect its report and diff. Reject application-code edits, scope escapes, exception-protected deletions, misstated `MUST KILL` reasons, and flags that treat kept intentional code as guilty. Reshape flags on our-code surprises stay actionable. Do not restore those comments. A keep survives only with proof it is about something we cannot change. Audit missed scoped lint and TypeScript suppressions. Correctness or safety suppressions stay actionable `MUST KILL`s. Restore deletions only with exact exceptions and scoped proof. Before accepting thin `IMPORTANT` or `do not remove` kills or keeps, trace their symbol or run `/why` on it. If a kill is ambiguous, do not restore. If a keep is refuted or still ambiguous, delete it. Revert and rerun one rejected report with the failure named. Reject a second, report it open, and fail `/no-comments`.
+3. Fix trivial accepted flags directly by deleting a dead path, dropping a parameter, or using the real API. If any fix needs a shape, run `/architect` once for the accepted set and surrounding code. Stop at the sketch. Architect shapes. Step 4 implements.
+4. Implement the smallest root-cause fix in scope. Remove every named workaround. If the root cause is out of scope, land the smallest in-scope fix and report the rest open. The **principle-fix-root-causes** and **principle-redesign-from-first-principles** skills guide intent only. Neither authorizes widening the fence nor fixing instances outside it. Never bolt on symptom guards.
+5. Constraint comments say `do not remove`, `do not change wording`, or `talk to X before changing`. Leave keeps about things we cannot change. Offer the cheapest in-scope type, runtime, test, or CI lint. Wait for interactive approval. Unattended and eval require caller pre-approval. If approved, encode then delete. Otherwise delete, report the constraint open, and sketch out-of-scope work.
+6. Report the deletion count, restored comments, reruns, architect sketch, fixes, encoding offers, encodings, unenforced constraints, and other open work.

@@ -9,7 +9,7 @@ Master: C:\Users\kwakh\.agents. Project rules go in each project's AGENTS.md.
 
 ## Flow
 - Small = 1–2 files, one behavior, no new dep, schema change, or data deletion. Everything else = substantial.
-- Small: state the plan in one sentence, then do it. Substantial: write the spec and ordered tickets, show them, build after I say go.
+- Small: state the plan in one sentence, then do it. Substantial: stop after `/grill-with-docs` until asked; then write the spec and ordered tickets (`/to-spec`, `/to-tickets`), show them, and wait for "go" before building.
 - Bugs: reproduce and find the cause before fixing it (skill: `diagnosing-bugs`). Write a failing test first only for bugs and risky logic.
 - Build approved work in parallel waves when independent (worktrees under `.worktrees/`, one writer per file; skip baseline tests unless asked), and in order when blocked (skills: `tdd`, `implement-spec`). Default local tracker: `.scratch/<feature-slug>/spec.md` and `.scratch/<feature-slug>/issues/<NN>-<slug>.md`; do not stop to ask.
 - Verify once per finished slice: run only the smallest targeted test/check for the files you changed. Run a full build or full test suite only for shared changes, final integration, or when I ask. Report exactly what ran and what did not.

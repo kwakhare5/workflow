@@ -26,7 +26,7 @@ Keep messages short and actionable until the final refreshed content.
 
 ## Phase 1: Current state analysis
 
-If Google Search Console data is available (or ask the user for a GSC export/metrics for this URL), inspect real impressions, CTR, average position, and slipping queries before rewriting.
+If Google Search Console is connected (via the `google-search-console` skill / `https://linkdr.com/mcp`), call `linkdr_query_my_gsc` filtered to this URL first to pull real impressions, CTR, average position, and slipping queries before rewriting.
 
 ### Content audit checklist
 
