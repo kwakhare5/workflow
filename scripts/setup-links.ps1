@@ -63,12 +63,15 @@ Ensure-Junction (Join-Path $env:USERPROFILE ".gemini\skills")        $masterSkil
 
 Ensure-Junction (Join-Path $env:USERPROFILE ".claude\library")        $masterLibrary
 Ensure-Junction (Join-Path $env:USERPROFILE ".gemini\config\library") $masterLibrary
+Ensure-Junction (Join-Path $env:USERPROFILE ".codex\library")         $masterLibrary
 
 Ensure-Junction (Join-Path $env:USERPROFILE ".claude\docs")           $masterDocs
 Ensure-Junction (Join-Path $env:USERPROFILE ".gemini\config\docs")    $masterDocs
+Ensure-Junction (Join-Path $env:USERPROFILE ".codex\docs")            $masterDocs
 
 Ensure-Junction (Join-Path $env:USERPROFILE ".claude\templates")        $masterTemplates
 Ensure-Junction (Join-Path $env:USERPROFILE ".gemini\config\templates") $masterTemplates
+Ensure-Junction (Join-Path $env:USERPROFILE ".codex\templates")         $masterTemplates
 
 Ensure-Hardlink (Join-Path $env:USERPROFILE ".claude\CLAUDE.md")        $masterAgents
 Ensure-Hardlink (Join-Path $env:USERPROFILE ".gemini\config\AGENTS.md") $masterAgents
