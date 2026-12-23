@@ -60,6 +60,7 @@ function Ensure-Hardlink([string]$LinkPath, [string]$TargetFile) {
 Ensure-Junction (Join-Path $env:USERPROFILE ".claude\skills")        $masterSkills
 Ensure-Junction (Join-Path $env:USERPROFILE ".gemini\config\skills") $masterSkills
 Ensure-Junction (Join-Path $env:USERPROFILE ".gemini\skills")        $masterSkills
+Ensure-Junction (Join-Path $env:USERPROFILE ".codex\skills")         $masterSkills
 
 Ensure-Junction (Join-Path $env:USERPROFILE ".claude\library")        $masterLibrary
 Ensure-Junction (Join-Path $env:USERPROFILE ".gemini\config\library") $masterLibrary
@@ -75,3 +76,4 @@ Ensure-Junction (Join-Path $env:USERPROFILE ".codex\templates")         $masterT
 
 Ensure-Hardlink (Join-Path $env:USERPROFILE ".claude\CLAUDE.md")        $masterAgents
 Ensure-Hardlink (Join-Path $env:USERPROFILE ".gemini\config\AGENTS.md") $masterAgents
+Ensure-Hardlink (Join-Path $env:USERPROFILE ".codex\AGENTS.md")         $masterAgents

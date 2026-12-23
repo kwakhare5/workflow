@@ -17,10 +17,10 @@ Global rules: follow `C:\Users\kwakh\.agents\AGENTS.md` first. This file adds pr
 - Env vars needed (names only, no secrets): `<VAR_ONE, VAR_TWO>`
 
 ## Specialist skills
-- Load from `C:\Users\kwakh\.agents\docs\SKILL-CATALOG.md` -> `C:\Users\kwakh\.agents\library\` when working in this repo:
+- Load from `C:\Users\kwakh\.agents\docs\skill-index.md` -> `C:\Users\kwakh\.agents\library\` when working in this repo:
   - UI / styling: `<e.g. shadcn, frontend-ui-engineering, design-taste-frontend, accessibility-engineering>`
   - Stack / domain: `<e.g. vercel-react-best-practices, supabase, supabase-postgres-best-practices>`
-- Missing capability: check `C:\Users\kwakh\.agents\skills\`, then `C:\Users\kwakh\.agents\docs\SKILL-CATALOG.md` (`library\`). Only search external skills (`find-skills`) and ask before installing anything.
+- Missing capability: check `C:\Users\kwakh\.agents\skills\`, then `C:\Users\kwakh\.agents\docs\skill-index.md` (`library\`). Only search external skills (`find-skills`) and ask before installing anything.
 
 ## Project rules and invariants
 - Data / domain contracts: `<invariants and gotchas that prevent breakages>`

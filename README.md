@@ -7,7 +7,7 @@ A curated, context-lean collection of global agent rules (`AGENTS.md`), **14 alw
 Loading 50+ skills into every session wastes context tokens and triggers unrelated stack or marketing rules on the wrong repo. This repository separates instructions into two tiers:
 
 - **`skills/` (14 active core skills):** Universal engineering-loop skills meant to stay auto-loaded (`grilling`, `grill-with-docs`, `domain-modeling`, `codebase-design`, `to-spec`, `to-tickets`, `using-git-worktrees`, `tdd`, `implement-spec`, `diagnosing-bugs`, `code-review`, `pr`, `handoff`, `subagents`).
-- **`library/` (46 on-demand skills across 8 task groups):** Specialist skills kept separate from `skills/` so harnesses do not auto-load them on every prompt. Agents consult [docs/SKILL-CATALOG.md](docs/SKILL-CATALOG.md) and read only the skill or task folder needed:
+- **`library/` (46 on-demand skills across 8 task groups):** Specialist skills kept separate from `skills/` so harnesses do not auto-load them on every prompt. Agents consult [docs/skill-index.md](docs/skill-index.md) and read only the skill or task folder needed:
   - `deep-clean` — DRY cleanup, architecture review, comment/suppression audits, test pruning
   - `verify-and-audit` — blast-radius checks, verification skill generation/maintenance, performance, security audit
   - `ui-and-polish` — accessibility, motion, mobile-native polish, UI stress-testing, shadcn/ui, design craft
@@ -23,7 +23,7 @@ Loading 50+ skills into every session wastes context tokens and triggers unrelat
 | Path | Description |
 |---|---|
 | [AGENTS.md](AGENTS.md) | Global rules covering response voice, small-vs-substantial workflow, scope gates, safety, and docs |
-| [docs/SKILL-CATALOG.md](docs/SKILL-CATALOG.md) | Full index of all `14` active and `46` library skills |
+| [docs/skill-index.md](docs/skill-index.md) | Index of all `46` on-demand library skills |
 | `skills/` | `14` core engineering-loop skills |
 | `library/` | `46` specialist skills grouped by task (`8` folders) |
 | `templates/` | `7` starter markdown templates for new repositories |

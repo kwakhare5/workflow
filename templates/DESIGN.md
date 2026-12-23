@@ -2,7 +2,7 @@
 
 Defines this project's visual tokens, typography, component conventions, and quality checks. Leave unused sections blank or delete them; load before building UI.
 
-For specialist guidance, check `C:\Users\kwakh\.agents\docs\SKILL-CATALOG.md` (`library/ui-and-polish/`):
+For specialist guidance, check `C:\Users\kwakh\.agents\docs\skill-index.md` (`library/ui-and-polish/`):
 - `design-taste-frontend` — company/marketing/landing sites and anti-slop finish gate
 - `frontend-ui-engineering` — React/Tailwind app UI patterns and states
 - `shadcn` — `shadcn/ui` component conventions and presets
