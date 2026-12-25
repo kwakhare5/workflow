@@ -1,6 +1,13 @@
-# workflow
+<h1 align="center">workflow</h1>
 
-A curated, context-lean collection of global agent rules (`AGENTS.md`), **14 always-on core skills**, **46 on-demand specialist library skills**, and **7 project starter templates**.
+<p align="center"><b>Curated, context-lean agent rules, 14 always-on core skills, 46 on-demand library skills, and 7 starter templates.</b></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white" alt="Markdown">
+  <img src="https://img.shields.io/badge/Core%20Skills-14-26A5E4?style=flat-square" alt="14 Core Skills">
+  <img src="https://img.shields.io/badge/Library%20Skills-46-6C47FF?style=flat-square" alt="46 Library Skills">
+  <img src="https://img.shields.io/badge/Templates-7-2EAD33?style=flat-square" alt="7 Templates">
+</p>
 
 ## What This Repo Is
 
