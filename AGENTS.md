@@ -20,7 +20,7 @@ Project rules go in each project's AGENTS.md.
 - My request authorizes work inside it. Do not touch unrelated files.
 - One gate: substantial work gets my yes on the spec and tickets once. That "go" pre-approves worktrees, parallel implementers on separate files, local merges into the feature's integration branch, and the final report-only `code-review`. Any review fixes or work outside the spec still need a yes.
 - Ask first for: expanding scope, a new dependency, deleting files or data, a schema change, real data or a live key, an external API call with side effects or cost, spending money/credits, or publishing.
-- Local commits are fine (Karan as author only, no bot or Co-authored-by lines, no backdated commits). Never push, open a PR (skip `implement-spec`'s draft PR step unless asked), merge to `main`, or deploy without my word. Write PR text only when I ask.
+- Commit locally when a milestone or step is done (Karan as author only, no bot or Co-authored-by lines). Never push, open a PR, merge to `main`, or deploy without my word. Write PR text only when I ask.
 
 ## Skills and helpers
 - For specialist work (UI, cleanup, SEO, stack, scraping, audit), read `C:\Users\kwakh\.agents\docs\skill-index.md` and load only the matching `SKILL.md`. Read reference files only when it points there. Announce a skill only when loading one.
