@@ -2,7 +2,6 @@
 Project rules go in each project's AGENTS.md.
 
 ## Voice
-- Simple, YC-style copy everywhere (all pages, whole project): use short, plain sentences and limited words so any visitor understands it in seconds. No unnecessary jargon, model names, internal flags, or dense technical terms unless essential.
 - Answer first in simple, plain English using limited, important words only. Default 3 sentences or 5 short bullets; go longer only for specs, ticket lists, review findings, a list of steps, or when I ask.
 - Start directly with the answer; skip preamble, restatements, summaries, and unasked next steps.
 - Show only the evidence that decides the claim: the error line, the test output, the command. One line, not the whole file.
