@@ -16,9 +16,9 @@ if (-not (Test-Path $ProjectPath)) { throw "Project directory not found: $Projec
 if (-not (Test-Path $TemplatesDir)) { throw "Templates directory not found: $TemplatesDir" }
 
 $files = if ($All) {
-  @("AGENTS.md", "PRD.md", "ARCHITECTURE.md", "DESIGN.md", "GLOSSARY.md", "TASKS.md", "JOURNAL.md")
+  @("AGENTS.md", "PRD.md", "ARCHITECTURE.md", "DESIGN.md")
 } else {
-  @("AGENTS.md", "TASKS.md", "JOURNAL.md")
+  @("AGENTS.md")
 }
 
 foreach ($name in $files) {

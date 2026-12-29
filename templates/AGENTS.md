@@ -37,4 +37,4 @@ Global rules: follow `C:\Users\kwakh\.agents\AGENTS.md` first. This file adds pr
 
 ## Folder map and doc map
 - `<path>/`: `<what lives here>`
-- Docs present: `<list only files that exist, e.g. ARCHITECTURE.md, GLOSSARY.md, docs/adr/>`
+- Docs present: `<list only files that exist, e.g. PRD.md, ARCHITECTURE.md, DESIGN.md, docs/adr/>`

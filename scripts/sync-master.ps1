@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-Syncs D:\workflow to the live master C:\Users\kwakh\.agents without touching .system skills or breaking NTFS hardlinks.
+Syncs this repo to the live master C:\Users\kwakh\.agents without touching .system skills or breaking NTFS hardlinks.
 #>
 [CmdletBinding()]
 param(

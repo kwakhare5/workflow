@@ -1,13 +1,7 @@
-# Local Desktop app caches & temporary databases
+# Local caches & temp files
 .scratch/
-.freebuff/
 .cache/
 *.log
 tmp/
 temp/
-
-# Offline skill archive (preserved locally on disk, ignored from version control)
-archive/
-WORKFLOW-*.txt
-AGENTS-*.txt
 
